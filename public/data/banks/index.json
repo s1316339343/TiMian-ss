@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-04T09:00:21.366Z",
+  "updatedAt": "2026-11-23T05:53:53.719Z",
   "banks": [
+    {
+      "id": "bank-mwstnz9r2eb5gqws2r28",
+      "title": "传感器 选择题判断题合集",
+      "description": "",
+      "category": "传感器",
+      "emoji": "📘",
+      "color": "blue",
+      "source": "传感器-选择题判断题合集.pdf",
+      "file": "bank-mwstnz9r2eb5gqws2r28.json",
+      "questionCount": 120,
+      "singleCount": 86,
+      "multipleCount": 2,
+      "judgeCount": 32,
+      "fillCount": 0,
+      "shortCount": 0,
+      "createdAt": "2026-11-23T05:29:06.666Z",
+      "updatedAt": "2026-11-23T05:52:25.299Z"
+    },
     {
       "id": "bank-mvw35hauesg0zm1e0po27",
       "title": "物联网架构与技术考试题",

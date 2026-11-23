@@ -1,0 +1,3124 @@
+{
+  "id": "bank-mwstnz9r2eb5gqws2r28",
+  "title": "传感器 选择题判断题合集",
+  "description": "",
+  "category": "传感器",
+  "emoji": "📘",
+  "color": "blue",
+  "source": "传感器-选择题判断题合集.pdf",
+  "file": "bank-mwstnz9r2eb5gqws2r28.json",
+  "createdAt": "2026-11-23T05:29:06.666Z",
+  "updatedAt": "2026-11-23T05:52:25.299Z",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "stem": "传感器在输入量由小到大(正行程)及由大到小(反行程)变化期间，其输入-输出特性曲线不重合的现象称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "漂移"
+        },
+        {
+          "key": "B",
+          "text": "线性度"
+        },
+        {
+          "key": "C",
+          "text": "重复性"
+        },
+        {
+          "key": "D",
+          "text": "迟滞"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "stem": "按传感器的检测对象分类，下列哪一项不属于此类分类范畴?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "热学量传感器"
+        },
+        {
+          "key": "B",
+          "text": "数字量传感器"
+        },
+        {
+          "key": "C",
+          "text": "力学量传感器"
+        },
+        {
+          "key": "D",
+          "text": "光学量传感器"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "stem": "传感器的静态特性是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "输入量为常量或变化很慢时，输出与输入之间的关系"
+        },
+        {
+          "key": "B",
+          "text": "传感器在阶跃输入下的响应特性"
+        },
+        {
+          "key": "C",
+          "text": "输入量随时间快速变化时传感器的输出响应特性"
+        },
+        {
+          "key": "D",
+          "text": "传感器在正弦输入下的频率响应特性"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "stem": "关于传感器技术发展趋势，下列说法不正确的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "传感器的智能化意味着不再需要敏感元件"
+        },
+        {
+          "key": "B",
+          "text": "传感器正朝着微型化、低功耗方向发展"
+        },
+        {
+          "key": "C",
+          "text": "MEMS 技术已成为传感器小型化与集成化的核心驱动力"
+        },
+        {
+          "key": "D",
+          "text": "传统物理传感器与化学、生物传感器技术的融合正在加速"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "stem": "传感器静态特性的主要技术指标不包括下列哪一项?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "线性度"
+        },
+        {
+          "key": "B",
+          "text": "迟滞"
+        },
+        {
+          "key": "C",
+          "text": "频率响应"
+        },
+        {
+          "key": "D",
+          "text": "灵敏度"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "stem": "用最小二乘法拟合直线来确定传感器线性度时，下列说法正确的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "最小二乘法拟合的直线使各校准点与拟合直线的偏差平方和最小"
+        },
+        {
+          "key": "B",
+          "text": "最小二乘法只能用于线性传感器"
+        },
+        {
+          "key": "C",
+          "text": "最小二乘法拟合的精度低于端点连线法"
+        },
+        {
+          "key": "D",
+          "text": "最小二乘法拟合的直线必须通过原点"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "stem": "按照我国制定的传感器分类体系表，传感器分为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "有源传感器和无源传感器两大类"
+        },
+        {
+          "key": "B",
+          "text": "物理量传感器、化学量传感器、生物量传感器三大类"
+        },
+        {
+          "key": "C",
+          "text": "模拟传感器和数字传感器两大类"
+        },
+        {
+          "key": "D",
+          "text": "接触式传感器和非接触式传感器两大类"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "stem": "传感器的漂移是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "传感器输出量的随机波动"
+        },
+        {
+          "key": "B",
+          "text": "传感器正反行程输出的不一致"
+        },
+        {
+          "key": "C",
+          "text": "在输入量不变的情况下，传感器输出量随时间变化的现象"
+        },
+        {
+          "key": "D",
+          "text": "传感器灵敏度随温度变化的现象"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "stem": "下列哪种方法不属于传感器非线性的校正方法?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "端点连线拟合"
+        },
+        {
+          "key": "B",
+          "text": "最小二乘拟合"
+        },
+        {
+          "key": "C",
+          "text": "过零旋转拟合"
+        },
+        {
+          "key": "D",
+          "text": "傅里叶变换"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "stem": "传感器线性度的计算公式 γ_L = ±(ΔL_max / y_FS) × 100%中，ΔL_max 表示( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "满量程输出值"
+        },
+        {
+          "key": "B",
+          "text": "零点输出值"
+        },
+        {
+          "key": "C",
+          "text": "平均偏差"
+        },
+        {
+          "key": "D",
+          "text": "最大非线性绝对误差"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "stem": "当传感器的输入从非零值缓慢增加时，在超过某一增量后输出发生可观测的变化，这个输入增量称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分辨力"
+        },
+        {
+          "key": "B",
+          "text": "量程"
+        },
+        {
+          "key": "C",
+          "text": "灵敏度"
+        },
+        {
+          "key": "D",
+          "text": "阈值"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "stem": "关于传感器灵敏度的说法，下列正确的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "非线性传感器的灵敏度也是常数"
+        },
+        {
+          "key": "B",
+          "text": "灵敏度是指传感器的输出量与输入量之比"
+        },
+        {
+          "key": "C",
+          "text": "线性传感器的灵敏度是常数，等于其静态特性的斜率"
+        },
+        {
+          "key": "D",
+          "text": "灵敏度越高，传感器的精度一定越高"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "stem": "传感器通常由以下哪几部分组成?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "传感元件、处理器、存储器"
+        },
+        {
+          "key": "B",
+          "text": "敏感元件、转换元件、基本电路"
+        },
+        {
+          "key": "C",
+          "text": "敏感元件、放大器、显示器"
+        },
+        {
+          "key": "D",
+          "text": "探头、导线、仪表"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "stem": "传感器的重复性是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "传感器输出量与输入量偏离理想直线的程度"
+        },
+        {
+          "key": "B",
+          "text": "传感器正反行程特性曲线不重合的程度"
+        },
+        {
+          "key": "C",
+          "text": "传感器输出随时间变化的现象"
+        },
+        {
+          "key": "D",
+          "text": "传感器在输入量按同一方向作全量程连续多次变化时，所得特性曲线不一致的程度"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "stem": "我国国家标准(GB7665—87)对传感器的定义是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "能够测量物理量的仪器仪表"
+        },
+        {
+          "key": "B",
+          "text": "能够将非电量转换为电量的器件"
+        },
+        {
+          "key": "C",
+          "text": "能够感受规定的被测量并按照一定规律转换成可用输出信号的器件和装置"
+        },
+        {
+          "key": "D",
+          "text": "由敏感元件和转换元件组成的测量装置"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "stem": "在直流电桥中，若只有一个桥臂为应变片(单臂电桥)，当应变片电阻变化为 ΔR 时，电桥输出电压约为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "U_0 = (1/8)(ΔR/R)·U_i"
+        },
+        {
+          "key": "B",
+          "text": "U_0 = (ΔR/R)·U_i"
+        },
+        {
+          "key": "C",
+          "text": "U_0 = (1/4)(ΔR/R)·U_i"
+        },
+        {
+          "key": "D",
+          "text": "U_0 = (1/2)(ΔR/R)·U_i"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "stem": "金属导体因机械变形而使其电阻值发生变化的现象称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "压电效应"
+        },
+        {
+          "key": "B",
+          "text": "压阻效应"
+        },
+        {
+          "key": "C",
+          "text": "霍尔效应"
+        },
+        {
+          "key": "D",
+          "text": "电阻应变效应"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "stem": "金属箔式应变片与金属丝式应变片相比，以下哪项不是其优点?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "横向效应小"
+        },
+        {
+          "key": "B",
+          "text": "形状多变"
+        },
+        {
+          "key": "C",
+          "text": "散热性能好"
+        },
+        {
+          "key": "D",
+          "text": "成本更低"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "stem": "应变片温度补偿中，自补偿方法的核心思想是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "使用两个相同的应变片分别接在相邻桥臂上"
+        },
+        {
+          "key": "B",
+          "text": "通过选择适当的敏感栅材料和基底材料，使应变片的温度特性与被测材料的线膨胀系数相匹配"
+        },
+        {
+          "key": "C",
+          "text": "降低供桥电压以减小温度影响"
+        },
+        {
+          "key": "D",
+          "text": "在桥臂中串联一个固定电阻"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "stem": "在直流电桥中，提高电桥灵敏度的有效方法是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "提高电桥的供桥电压"
+        },
+        {
+          "key": "B",
+          "text": "降低供桥电压"
+        },
+        {
+          "key": "C",
+          "text": "桥臂各串联一片应变片"
+        },
+        {
+          "key": "D",
+          "text": "增大应变片的初始电阻值"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "stem": "将金属应变片的电阻丝绕成敏感栅后，虽然长度相同，但应变状态不同，其灵敏系数降低了，这种现象称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "零漂"
+        },
+        {
+          "key": "B",
+          "text": "横向效应"
+        },
+        {
+          "key": "C",
+          "text": "蠕变"
+        },
+        {
+          "key": "D",
+          "text": "边缘效应"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "stem": "电阻应变片的灵敏系数 K 与金属丝灵敏系数K_0的关系是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "二者无关"
+        },
+        {
+          "key": "B",
+          "text": "K =K_0"
+        },
+        {
+          "key": "C",
+          "text": "K < K_0"
+        },
+        {
+          "key": "D",
+          "text": "K > K_0"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "stem": "在等截面悬臂梁上粘贴四个完全相同的电阻应变片组成差动全桥电路，应变片应如何粘贴?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "全部粘贴在梁的下表面"
+        },
+        {
+          "key": "B",
+          "text": "粘贴在梁的侧面"
+        },
+        {
+          "key": "C",
+          "text": "两个粘贴在上表面(受拉)，两个粘贴在下表面(受压)，且位置对称"
+        },
+        {
+          "key": "D",
+          "text": "全部粘贴在梁的上表面"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "stem": "全桥差动电路工作时，其输出电压是单臂电桥的( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 倍"
+        },
+        {
+          "key": "B",
+          "text": "3 倍"
+        },
+        {
+          "key": "C",
+          "text": "8 倍"
+        },
+        {
+          "key": "D",
+          "text": "2 倍"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "stem": "金属丝应变灵敏系数K_0的表达式为K_0 = (1 + 2μ) + ((dρ/ρ)/ε)，其中对于金属材料，( )项起主要作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "((dρ/ρ)/ε)"
+        },
+        {
+          "key": "B",
+          "text": "(1 + 2μ)"
+        },
+        {
+          "key": "C",
+          "text": "取决于温度"
+        },
+        {
+          "key": "D",
+          "text": "两者作用相同"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "stem": "金属丝电阻应变片的基本结构不包括以下哪一部分?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "弹性元件"
+        },
+        {
+          "key": "B",
+          "text": "敏感栅"
+        },
+        {
+          "key": "C",
+          "text": "基片"
+        },
+        {
+          "key": "D",
+          "text": "覆盖层"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "stem": "半桥差动电路与单臂电桥相比，其输出电压和灵敏度( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "是单臂的 4 倍"
+        },
+        {
+          "key": "B",
+          "text": "是单臂的 1/2"
+        },
+        {
+          "key": "C",
+          "text": "是单臂的 2 倍"
+        },
+        {
+          "key": "D",
+          "text": "与单臂相同"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "stem": "以下哪项不属于电阻应变式传感器的典型应用?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "应变式力传感器(称重)"
+        },
+        {
+          "key": "B",
+          "text": "应变式压力传感器"
+        },
+        {
+          "key": "C",
+          "text": "热电偶温度传感器"
+        },
+        {
+          "key": "D",
+          "text": "应变式加速度传感器"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "stem": "金属丝电阻应变片的敏感栅通常由直径约为多少的金属丝绕制而成?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1~0.5mm"
+        },
+        {
+          "key": "B",
+          "text": "1~5mm"
+        },
+        {
+          "key": "C",
+          "text": "0.01~0.05mm"
+        },
+        {
+          "key": "D",
+          "text": "0.002~0.005mm"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "stem": "变极距型电容传感器的灵敏度与初始极距d_0的关系是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "与d_0无关"
+        },
+        {
+          "key": "B",
+          "text": "与d_0成正比"
+        },
+        {
+          "key": "C",
+          "text": "与d_0成反比"
+        },
+        {
+          "key": "D",
+          "text": "与d_0的平方成反比"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q31",
+      "type": "single",
+      "stem": "电容式传感器的工作原理基于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "电容器的电容量随被测量的变化而变化"
+        },
+        {
+          "key": "B",
+          "text": "电磁感应效应"
+        },
+        {
+          "key": "C",
+          "text": "电阻应变效应"
+        },
+        {
+          "key": "D",
+          "text": "压电效应"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q32",
+      "type": "single",
+      "stem": "电容传声器的工作原理是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "利用电磁感应将声波转换为电信号"
+        },
+        {
+          "key": "B",
+          "text": "利用热电效应将声波转换为电信号"
+        },
+        {
+          "key": "C",
+          "text": "利用压电效应将声波转换为电信号"
+        },
+        {
+          "key": "D",
+          "text": "利用膜片振动改变电容量，从而改变电路中的电流和负载电阻上的电压"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q33",
+      "type": "single",
+      "stem": "电容式传感器可以测量以下哪些物理量?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "位移、振动、角度、加速度等机械量，以及压力、差压、液面、成分含量等"
+        },
+        {
+          "key": "B",
+          "text": "仅能测量液位"
+        },
+        {
+          "key": "C",
+          "text": "仅能测量压力"
+        },
+        {
+          "key": "D",
+          "text": "仅能测量位移"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q34",
+      "type": "single",
+      "stem": "差动结构在变极距型电容传感器中的主要作用是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "增大传感器的体积"
+        },
+        {
+          "key": "B",
+          "text": "提高灵敏度和改善非线性"
+        },
+        {
+          "key": "C",
+          "text": "降低制造成本"
+        },
+        {
+          "key": "D",
+          "text": "减小测量范围"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "stem": "差动式电容压力传感器中，活动电极通常采用( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "塑料薄膜"
+        },
+        {
+          "key": "B",
+          "text": "金属丝"
+        },
+        {
+          "key": "C",
+          "text": "陶瓷片"
+        },
+        {
+          "key": "D",
+          "text": "圆形薄金属膜片"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q36",
+      "type": "single",
+      "stem": "差动脉冲调宽电路用于电容式传感器的主要优点是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "电路复杂"
+        },
+        {
+          "key": "B",
+          "text": "采用直流供电，不需要相敏检波与解调"
+        },
+        {
+          "key": "C",
+          "text": "需要相敏检波与解调"
+        },
+        {
+          "key": "D",
+          "text": "输出为模拟量"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "stem": "电容测厚仪用于测量金属带材在轧制过程中的厚度变化，其工作原理是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "带材只是上下波动时，总电容量变化"
+        },
+        {
+          "key": "B",
+          "text": "带材的硬度变化使电容量变化"
+        },
+        {
+          "key": "C",
+          "text": "带材的温度变化使电容量变化"
+        },
+        {
+          "key": "D",
+          "text": "带材的厚度变化使电容量变化"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "stem": "变介电常数型电容式传感器常用于测量( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "位移和加速度"
+        },
+        {
+          "key": "B",
+          "text": "电介质的厚度、液位以及介质材料的温度、湿度"
+        },
+        {
+          "key": "C",
+          "text": "力和扭矩"
+        },
+        {
+          "key": "D",
+          "text": "磁场强度"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "stem": "变极距型电容式传感器的输出特性$C=f(\\text{d})$是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "指数关系"
+        },
+        {
+          "key": "B",
+          "text": "非线性关系，但在$\\Delta\\text{d}/\\text{d}_0$很小时近似线性"
+        },
+        {
+          "key": "C",
+          "text": "线性关系"
+        },
+        {
+          "key": "D",
+          "text": "完全平方关系"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q40",
+      "type": "single",
+      "stem": "变面积型电容式传感器的输出特性是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对数关系"
+        },
+        {
+          "key": "B",
+          "text": "线性关系"
+        },
+        {
+          "key": "C",
+          "text": "非线性关系"
+        },
+        {
+          "key": "D",
+          "text": "平方关系"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "stem": "变压器电桥测量电路用于电容式传感器时，电桥的平衡条件是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "两桥臂阻抗相等"
+        },
+        {
+          "key": "B",
+          "text": "两桥臂电感相等"
+        },
+        {
+          "key": "C",
+          "text": "两桥臂电阻相等"
+        },
+        {
+          "key": "D",
+          "text": "两桥臂电流相等"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "stem": "运算放大器式测量电路用于电容式传感器的主要优点是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以克服变极距型电容传感器的非线性"
+        },
+        {
+          "key": "B",
+          "text": "需要高电压供电"
+        },
+        {
+          "key": "C",
+          "text": "电路结构复杂"
+        },
+        {
+          "key": "D",
+          "text": "输出阻抗高"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q43",
+      "type": "multiple",
+      "stem": "根据测量原理的不同，电容式传感器主要分为哪三种类型?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "变磁阻型、变磁通型、变互感型"
+        },
+        {
+          "key": "B",
+          "text": "变电阻型、变电感型、变电容型"
+        },
+        {
+          "key": "C",
+          "text": "压阻型、压电型、热电型"
+        },
+        {
+          "key": "D",
+          "text": "变极距型、变面积型、变介电常数型"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "low"
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "stem": "差动变压器的零点残余电压是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "次级绕组感应电动势的幅值"
+        },
+        {
+          "key": "B",
+          "text": "初级绕组上的激励电压"
+        },
+        {
+          "key": "C",
+          "text": "衔铁处于中间位置(零位移)时不为零的最小输出电压"
+        },
+        {
+          "key": "D",
+          "text": "衔铁处于满量程时的输出电压"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "stem": "变磁阻式传感器中，磁路的总磁阻主要取决于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "铁芯的磁阻"
+        },
+        {
+          "key": "B",
+          "text": "线圈的匝数"
+        },
+        {
+          "key": "C",
+          "text": "空气隙的磁阻"
+        },
+        {
+          "key": "D",
+          "text": "衔铁的运动速度"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q46",
+      "type": "single",
+      "stem": "差动变压器式传感器(互感式电感传感器)的实质是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "一个振荡器，衔铁位移改变振荡频率"
+        },
+        {
+          "key": "B",
+          "text": "一个电桥，衔铁位移改变桥臂电阻"
+        },
+        {
+          "key": "C",
+          "text": "一个变压器，衔铁位移改变初级与两个次级绕组之间的互感差"
+        },
+        {
+          "key": "D",
+          "text": "一个自感线圈，衔铁位移改变线圈自感"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "stem": "根据电涡流传感器的等效电路分析，涡流效应使线圈的( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "等效电阻和等效电感均减小"
+        },
+        {
+          "key": "B",
+          "text": "等效电阻减小，等效电感增大"
+        },
+        {
+          "key": "C",
+          "text": "等效电阻增大，等效电感减小"
+        },
+        {
+          "key": "D",
+          "text": "等效电阻和等效电感均增大"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q48",
+      "type": "single",
+      "stem": "相敏检波电路在差动变压器测量电路中的核心作用是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "滤除高频噪声"
+        },
+        {
+          "key": "B",
+          "text": "将直流信号转换为交流信号"
+        },
+        {
+          "key": "C",
+          "text": "通过鉴别输出信号的相位，同时反映位移的大小和方向"
+        },
+        {
+          "key": "D",
+          "text": "将交流信号放大"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q49",
+      "type": "single",
+      "stem": "产生差动变压器零点残余电压的主要原因是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "衔铁移动速度过快"
+        },
+        {
+          "key": "B",
+          "text": "激励电源频率过低"
+        },
+        {
+          "key": "C",
+          "text": "两个次级绕组的互感、电感、内阻不完全相同，几何尺寸存在差异"
+        },
+        {
+          "key": "D",
+          "text": "初级绕组匝数过多"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "stem": "电涡流传感器工作时，线圈中通以交变电流，置于交变磁场中的金属导体内产生涡流。涡流产生的磁场对原磁场的作用是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "增强原磁场"
+        },
+        {
+          "key": "B",
+          "text": "削弱原磁场"
+        },
+        {
+          "key": "C",
+          "text": "仅改变原磁场的频率，不改变幅值"
+        },
+        {
+          "key": "D",
+          "text": "与原磁场正交，互不影响"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q51",
+      "type": "multiple",
+      "stem": "典型的变磁阻式传感器主要由以下哪三部分组成？( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "敏感栅、基片、覆盖层"
+        },
+        {
+          "key": "B",
+          "text": "初级线圈、次级线圈、铁芯"
+        },
+        {
+          "key": "C",
+          "text": "线圈、铁芯、活动衔铁"
+        },
+        {
+          "key": "D",
+          "text": "发射线圈、接收线圈、被测导体"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q52",
+      "type": "single",
+      "stem": "变气隙厚度型自感传感器的灵敏度与气隙厚度 δ 的关系是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "与 δ 成反比"
+        },
+        {
+          "key": "B",
+          "text": "与 δ 成正比"
+        },
+        {
+          "key": "C",
+          "text": "与 δ 的平方成正比"
+        },
+        {
+          "key": "D",
+          "text": "与 δ 的平方成反比"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q53",
+      "type": "single",
+      "stem": "按照激励频率的高低，电涡流传感器可分为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "自感式和互感式"
+        },
+        {
+          "key": "B",
+          "text": "高频反射式和低频透射式"
+        },
+        {
+          "key": "C",
+          "text": "变气隙式和变截面积式"
+        },
+        {
+          "key": "D",
+          "text": "调幅式和调频式"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q54",
+      "type": "single",
+      "stem": "变磁阻式传感器采用差动结构后，与单线圈结构相比，其主要性能改善是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "灵敏度降低，线性度改善"
+        },
+        {
+          "key": "B",
+          "text": "灵敏度提高一倍，非线性误差减小"
+        },
+        {
+          "key": "C",
+          "text": "灵敏度不变，量程扩大一倍"
+        },
+        {
+          "key": "D",
+          "text": "仅温度稳定性提高，其他性能不变"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q55",
+      "type": "single",
+      "stem": "变磁阻式传感器的核心工作原理是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "被测非电量变化引起线圈互感变化，从而改变次级感应电动势"
+        },
+        {
+          "key": "B",
+          "text": "被测非电量变化引起金属导体产生电涡流，从而改变线圈阻抗"
+        },
+        {
+          "key": "C",
+          "text": "被测非电量变化引起磁路磁阻变化，从而改变线圈的自感量"
+        },
+        {
+          "key": "D",
+          "text": "被测非电量变化引起电容极板间距变化，从而改变电容量"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q56",
+      "type": "single",
+      "stem": "为了减小变气隙式自感传感器的非线性误差，实际测量中通常采取的措施是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "增大气隙厚度的变化范围"
+        },
+        {
+          "key": "B",
+          "text": "降低供电频率"
+        },
+        {
+          "key": "C",
+          "text": "增大线圈匝数"
+        },
+        {
+          "key": "D",
+          "text": "采用差动结构"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q57",
+      "type": "single",
+      "stem": "差动变压器输出的是交流电压，若仅用普通交流电压表测量，存在的问题是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "只能反映位移的大小，不能判别位移的方向"
+        },
+        {
+          "key": "B",
+          "text": "无法测量位移的大小"
+        },
+        {
+          "key": "C",
+          "text": "交直流均可直接测量，无任何问题"
+        },
+        {
+          "key": "D",
+          "text": "只能反映位移的方向，不能反映大小"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q58",
+      "type": "single",
+      "stem": "减小差动变压器零点残余电压的措施中，下列哪一项不属于常用方法?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "选用补偿电路(如串并联电阻、电容)"
+        },
+        {
+          "key": "B",
+          "text": "提高激励电源的频率以增大涡流效应"
+        },
+        {
+          "key": "C",
+          "text": "从设计和工艺上尽量保证线路和磁路的对称"
+        },
+        {
+          "key": "D",
+          "text": "采用相敏检波电路"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q59",
+      "type": "single",
+      "stem": "用热电阻测温时，在电桥测量电路中常采用三线制接法，其主要目的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "增大热电阻的灵敏度"
+        },
+        {
+          "key": "B",
+          "text": "减小或消除引线电阻及其变化带来的测量误差"
+        },
+        {
+          "key": "C",
+          "text": "提高桥路的供电电压"
+        },
+        {
+          "key": "D",
+          "text": "简化接线，方便安装"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q60",
+      "type": "single",
+      "stem": "中间温度定律为下列哪一项的应用提供了直接的理论基础?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "三线制接法"
+        },
+        {
+          "key": "B",
+          "text": "热敏电阻的线性化"
+        },
+        {
+          "key": "C",
+          "text": "补偿导线的使用"
+        },
+        {
+          "key": "D",
+          "text": "电桥补偿法"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q61",
+      "type": "single",
+      "stem": "下列冷端补偿方法中，适用于实验室精密测量、能提供最准确基准的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "计算修正法"
+        },
+        {
+          "key": "B",
+          "text": "补偿导线法"
+        },
+        {
+          "key": "C",
+          "text": "补偿电桥法"
+        },
+        {
+          "key": "D",
+          "text": "0℃恒温法"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q62",
+      "type": "single",
+      "stem": "在工作温度范围内，电阻值随温度升高而减小的热敏电阻称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正温度系数热敏电阻(PTC)"
+        },
+        {
+          "key": "B",
+          "text": "线性热敏电阻"
+        },
+        {
+          "key": "C",
+          "text": "负温度系数热敏电阻(NTC)"
+        },
+        {
+          "key": "D",
+          "text": "临界温度热敏电阻(CTR)"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q63",
+      "type": "single",
+      "stem": "金属热电阻传感器的工作原理是基于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "金属材料受热后产生热电动势"
+        },
+        {
+          "key": "B",
+          "text": "金属材料的电阻率随温度升高而显著减小"
+        },
+        {
+          "key": "C",
+          "text": "金属材料的电阻值随温度升高呈指数规律下降"
+        },
+        {
+          "key": "D",
+          "text": "金属材料的电阻值随温度升高而增大的特性"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q64",
+      "type": "single",
+      "stem": "热电偶测温的基本原理是基于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "半导体 PN 结的伏安特性随温度变化"
+        },
+        {
+          "key": "B",
+          "text": "两种不同导体组成闭合回路，当两接点温度不同时产生热电动势"
+        },
+        {
+          "key": "C",
+          "text": "热敏电阻的阻值随温度变化"
+        },
+        {
+          "key": "D",
+          "text": "金属导体的电阻随温度变化"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q65",
+      "type": "single",
+      "stem": "目前工业上最常用的铂热电阻，其标准初始电阻值(0℃时)通常不包括( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "100Ω"
+        },
+        {
+          "key": "B",
+          "text": "10Ω"
+        },
+        {
+          "key": "C",
+          "text": "1000Ω"
+        },
+        {
+          "key": "D",
+          "text": "50Ω"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q66",
+      "type": "single",
+      "stem": "热敏电阻测温的原理是根据它们的( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "伏安特性"
+        },
+        {
+          "key": "B",
+          "text": "标称电阻值"
+        },
+        {
+          "key": "C",
+          "text": "热电特性"
+        },
+        {
+          "key": "D",
+          "text": "测量功率"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q67",
+      "type": "single",
+      "stem": "热电偶分度表给出的热电动势与温度的关系，其参考端(冷端)温度规定为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "25℃"
+        },
+        {
+          "key": "B",
+          "text": "20℃"
+        },
+        {
+          "key": "C",
+          "text": "室温"
+        },
+        {
+          "key": "D",
+          "text": "0℃"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "stem": "热敏电阻与金属热电阻相比，其主要优点是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "测温范围宽，高温稳定性好"
+        },
+        {
+          "key": "B",
+          "text": "温度系数大，灵敏度高，电阻值大"
+        },
+        {
+          "key": "C",
+          "text": "结构简单，成本极低"
+        },
+        {
+          "key": "D",
+          "text": "线性度好，互换性强"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q69",
+      "type": "single",
+      "stem": "热电偶中产生热电势的必要条件是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "两热电极材料不同，两端温度不同"
+        },
+        {
+          "key": "B",
+          "text": "两热电极的几何尺寸不同"
+        },
+        {
+          "key": "C",
+          "text": "两热电极材料相同，两端温度不同"
+        },
+        {
+          "key": "D",
+          "text": "两热电极材料不同，两端温度相同"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q70",
+      "type": "single",
+      "stem": "关于热敏电阻的温度系数，下列说法正确的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "PTC 热敏电阻的温度系数为负值"
+        },
+        {
+          "key": "B",
+          "text": "NTC 热敏电阻的温度系数为正值"
+        },
+        {
+          "key": "C",
+          "text": "NTC 热敏电阻的温度系数在工作范围内一般为负值，且数值较大"
+        },
+        {
+          "key": "D",
+          "text": "所有热敏电阻的温度系数均为常数，不随温度变化"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q71",
+      "type": "single",
+      "stem": "中间温度定律的数学表达式为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "$E_{AB}(t, t_0) = E_{AB}(t_n, t_0) -E_{AB}(t, t_n)$"
+        },
+        {
+          "key": "B",
+          "text": "$E_{AB}(t, t_0) = E_{AB}(t, t_n) +E_{AB}(t_n, t_0)$"
+        },
+        {
+          "key": "C",
+          "text": "$E_{AB}(t, t_0) = E_{AB}(t, t_n) -E_{AB}(t_n, t_0)$"
+        },
+        {
+          "key": "D",
+          "text": "$E_{AB}(t, t_0) = E_{AB}(t, t_n) \\timesE_{AB}(t_n, t_0)$"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q72",
+      "type": "single",
+      "stem": "中间导体定律表明，在热电偶回路中接入第三种导体，只要满足一定条件，对回路总热电势没有影响。该条件是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "第三种导体的材料与热电极相同"
+        },
+        {
+          "key": "B",
+          "text": "第三种导体的两端温度相同"
+        },
+        {
+          "key": "C",
+          "text": "第三种导体的长度足够短"
+        },
+        {
+          "key": "D",
+          "text": "第三种导体的电阻足够小"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q73",
+      "type": "single",
+      "stem": "热电偶中热电势的组成部分包括( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "接触电势和温差电势"
+        },
+        {
+          "key": "B",
+          "text": "感应电势和切割电势"
+        },
+        {
+          "key": "C",
+          "text": "仅温差电势"
+        },
+        {
+          "key": "D",
+          "text": "仅接触电势"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q74",
+      "type": "single",
+      "stem": "霍尔传感器的工作原理是基于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "线圈中磁通量变化产生感应电动势"
+        },
+        {
+          "key": "B",
+          "text": "载流导体在磁场中受到洛伦兹力作用而产生横向电势差"
+        },
+        {
+          "key": "C",
+          "text": "半导体材料的电阻率随磁场变化"
+        },
+        {
+          "key": "D",
+          "text": "磁性材料的磁阻随外磁场变化"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q75",
+      "type": "single",
+      "stem": "电压放大器与电荷放大器相比，电压放大器的主要缺点是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能放大动态信号"
+        },
+        {
+          "key": "B",
+          "text": "输出电压与电缆电容有关，电缆长度变化会影响测量精度"
+        },
+        {
+          "key": "C",
+          "text": "电路复杂，成本高"
+        },
+        {
+          "key": "D",
+          "text": "输入阻抗不够高"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q76",
+      "type": "single",
+      "stem": "两个压电元件串联连接与单片使用时相比，其输出特性为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "输出电荷量与单片相同，输出电压增大一倍，总电容为单片的一半"
+        },
+        {
+          "key": "B",
+          "text": "输出电荷量减半，输出电压增大一倍"
+        },
+        {
+          "key": "C",
+          "text": "输出电荷量不变，输出电压不变，总电容不变"
+        },
+        {
+          "key": "D",
+          "text": "输出电荷量增大一倍，输出电压不变"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q77",
+      "type": "single",
+      "stem": "霍尔元件通常由半导体材料制成，其主要原因是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "半导体材料的电阻率低，便于通过大电流"
+        },
+        {
+          "key": "B",
+          "text": "半导体的载流子浓度低，霍尔系数大，霍尔灵敏度高"
+        },
+        {
+          "key": "C",
+          "text": "半导体材料的机械强度高"
+        },
+        {
+          "key": "D",
+          "text": "半导体材料的热稳定性优于金属"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q78",
+      "type": "single",
+      "stem": "压电传感器不能用于静态测量，其根本原因是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "压电材料的压电常数太小"
+        },
+        {
+          "key": "B",
+          "text": "电荷会通过测量电路的输入电阻和传感器自身的绝缘电阻缓慢泄漏"
+        },
+        {
+          "key": "C",
+          "text": "静态力作用下压电材料不产生电荷"
+        },
+        {
+          "key": "D",
+          "text": "静态测量时传感器的电容会发生变化"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q79",
+      "type": "single",
+      "stem": "霍尔元件在额定控制电流作用下，不加外磁场时输出端之间的电动势不为零，这种现象称为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "零点残余电压"
+        },
+        {
+          "key": "B",
+          "text": "磁阻效应"
+        },
+        {
+          "key": "C",
+          "text": "温度漂移"
+        },
+        {
+          "key": "D",
+          "text": "不等位电势"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q80",
+      "type": "single",
+      "stem": "压电传感器测量电路中，前置放大器的输入阻抗必须( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "很高，以防止电荷迅速泄漏，减小测量误差"
+        },
+        {
+          "key": "B",
+          "text": "很低，以便快速泄放电荷"
+        },
+        {
+          "key": "C",
+          "text": "与压电元件的内阻相匹配"
+        },
+        {
+          "key": "D",
+          "text": "等于电缆电容的容抗"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q81",
+      "type": "single",
+      "stem": "压电传感器的工作原理是基于( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "弹性元件的变形引起电容变化"
+        },
+        {
+          "key": "B",
+          "text": "半导体材料的电阻随温度变化"
+        },
+        {
+          "key": "C",
+          "text": "某些电介质在受力变形时表面产生电荷的压电效应"
+        },
+        {
+          "key": "D",
+          "text": "金属导体在磁场中运动产生感应电动势"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q82",
+      "type": "single",
+      "stem": "压电式加速度传感器主要用于测量( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "恒定磁场"
+        },
+        {
+          "key": "B",
+          "text": "静态位移"
+        },
+        {
+          "key": "C",
+          "text": "动态加速度和振动"
+        },
+        {
+          "key": "D",
+          "text": "静态加速度"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q83",
+      "type": "single",
+      "stem": "补偿霍尔元件不等位电势的常用方法是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "在桥臂上并联可调电阻，使电桥重新平衡"
+        },
+        {
+          "key": "B",
+          "text": "在霍尔输出端并联电容"
+        },
+        {
+          "key": "C",
+          "text": "增加外磁场的强度"
+        },
+        {
+          "key": "D",
+          "text": "提高激励电流的幅值"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q84",
+      "type": "single",
+      "stem": "两个压电元件采用并联连接与单片使用时相比，其输出特性为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "输出电荷量增大一倍，输出电容增大一倍，输出电压不变"
+        },
+        {
+          "key": "B",
+          "text": "输出电荷量不变，输出电压增大一倍"
+        },
+        {
+          "key": "C",
+          "text": "输出电荷量、输出电压和输出电容均不变"
+        },
+        {
+          "key": "D",
+          "text": "输出电荷量增大一倍，输出电容减半，输出电压增大一倍"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q85",
+      "type": "single",
+      "stem": "霍尔元件产生温度误差的主要原因是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "外磁场的强度随温度变化"
+        },
+        {
+          "key": "B",
+          "text": "激励电流的稳定性随温度变化"
+        },
+        {
+          "key": "C",
+          "text": "霍尔电极的焊接位置随温度变化"
+        },
+        {
+          "key": "D",
+          "text": "半导体的载流子迁移率、电阻率和霍尔系数均随温度变化"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q86",
+      "type": "single",
+      "stem": "霍尔元件常用于测量以下哪个物理量?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "湿度"
+        },
+        {
+          "key": "B",
+          "text": "化学成分"
+        },
+        {
+          "key": "C",
+          "text": "磁场"
+        },
+        {
+          "key": "D",
+          "text": "温度"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q87",
+      "type": "single",
+      "stem": "压电陶瓷材料在原始状态下通常不具有压电性，必须经过( )后才具有压电效应。",
+      "options": [
+        {
+          "key": "A",
+          "text": "表面镀膜"
+        },
+        {
+          "key": "B",
+          "text": "极化处理"
+        },
+        {
+          "key": "C",
+          "text": "退火处理"
+        },
+        {
+          "key": "D",
+          "text": "高温烧结"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q88",
+      "type": "single",
+      "stem": "霍尔元件的灵敏度 K_H 与下列哪个因素有关?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "仅与材料的霍尔系数有关"
+        },
+        {
+          "key": "B",
+          "text": "与材料性质有关，还与霍尔元件的厚度 d 有关"
+        },
+        {
+          "key": "C",
+          "text": "仅与霍尔元件的几何尺寸有关"
+        },
+        {
+          "key": "D",
+          "text": "与激励电流的大小有关，与材料无关"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q89",
+      "type": "judge",
+      "stem": "传感器漂移产生的原因仅由周围环境(如温度、湿度)引起，与传感器自身结构参数无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q90",
+      "type": "judge",
+      "stem": "线性度越小，说明传感器的输出-输入特性越接近理想直线，线性特性越好。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q91",
+      "type": "judge",
+      "stem": "传感器的敏感元件和转换元件是同一个元件，二者没有区别。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q92",
+      "type": "judge",
+      "stem": "在选择传感器量程时，被测量值应尽量接近满量程(一般为量程的 2/3 以上)，这样可以减小测量误差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q93",
+      "type": "judge",
+      "stem": "传感器的迟滞现象是由于正反行程中输出与输入特性曲线不重合引起的，与传感器的机械结构和材料特性无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q94",
+      "type": "judge",
+      "stem": "对于金属丝材料，应变灵敏系数$K_0$主要由材料的几何尺寸变化决定，电阻率变化的影响可以忽略。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q95",
+      "type": "judge",
+      "stem": "应变片的温度误差仅由环境温度变化引起，与应变片自身的温度特性无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q96",
+      "type": "judge",
+      "stem": "直流电桥的平衡条件是相对两臂电阻的乘积相等，即$R_1R_3 = R_2R_4$。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q97",
+      "type": "judge",
+      "stem": "金属丝电阻应变片和金属箔式应变片都属于金属电阻应变片，二者的敏感栅材料加工工艺不同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q98",
+      "type": "judge",
+      "stem": "金属箔式应变片因箔栅很薄，能较好地反映构件表面的变形，测量精度较高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q99",
+      "type": "judge",
+      "stem": "单臂电桥的输出电压与应变片电阻相对变化量成正比，且没有非线性误差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q100",
+      "type": "judge",
+      "stem": "运算放大器式测量电路用于电容式传感器时，输出电压与电容变化量呈线性关系，可克服变极距型电容传感器的非线性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q101",
+      "type": "judge",
+      "stem": "变面积型电容式传感器的输出特性是非线性的，量程受线性范围限制。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q102",
+      "type": "judge",
+      "stem": "变极距型电容式传感器的输出特性是线性的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q103",
+      "type": "judge",
+      "stem": "调频测量电路将电容式传感器作为 LC 振荡器谐振回路的一部分，当电容变化时，振荡频率发生相应的变化。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q104",
+      "type": "judge",
+      "stem": "电容式传感器是将被测量的变化转换为电容量变化的传感器，其工作原理基于平行板电容器公式$C = \\varepsilon_0\\varepsilon_\\text{r}S/\\text{d}$。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q105",
+      "type": "judge",
+      "stem": "变极距型电容式传感器中，初始极距$d_0$越小，灵敏度越高，但$d_0$过小容易引起电容器击穿或短路。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q106",
+      "type": "judge",
+      "stem": "变磁阻式传感器的磁路总磁阻中，铁芯磁阻通常可以忽略，气隙磁阻起决定性作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q107",
+      "type": "judge",
+      "stem": "变气隙厚度型自感传感器的灵敏度在整个量程内是常数，因此输出与气隙变化量始终保持严格的线性关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q108",
+      "type": "judge",
+      "stem": "电涡流的贯穿深度与激励频率的平方根成反比，频率越高，涡流越集中在导体表面，趋肤效应越显著。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q109",
+      "type": "judge",
+      "stem": "差动变压器的零点残余电压可以通过提高激励电源频率来完全消除。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q110",
+      "type": "judge",
+      "stem": "电涡流传感器可以测量非金属材料(如塑料、玻璃)的位移，因为涡流效应不依赖于材料的导电性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q111",
+      "type": "judge",
+      "stem": "补偿导线的作用是消除冷端温度变化对测温的影响，因此使用补偿导线后不再需要任何冷端补偿措施。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q112",
+      "type": "judge",
+      "stem": "金属热电阻的电阻值随温度升高而增大，其温度系数为正值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q113",
+      "type": "judge",
+      "stem": "标准电极定律的作用是，只要已知各种热电极对标准电极(纯铂)的热电动势，就可以计算任意两种热电极配成热电偶后的热电动势。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q114",
+      "type": "judge",
+      "stem": "热电偶回路中，热电动势的大小不仅与热电极材料和两接点温度有关，还与热电极的长度、直径和沿电极的温度分布有关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q115",
+      "type": "judge",
+      "stem": "NTC 热敏电阻的电阻值随温度升高而呈指数规律减小，其灵敏度通常高于金属热电阻。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q116",
+      "type": "judge",
+      "stem": "霍尔元件的不等位电势是指不加外磁场时，霍尔输出端之间的空载电动势不为零的现象。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q117",
+      "type": "judge",
+      "stem": "压电传感器可以用于测量静态力或恒定压力，只要测量电路的输入阻抗足够高即可。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q118",
+      "type": "judge",
+      "stem": "压电陶瓷经过极化处理后具有压电性，其压电常数通常比石英晶体大，因此灵敏度更高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q119",
+      "type": "judge",
+      "stem": "电荷放大器的输出电压主要取决于反馈电容，受电缆电容的影响很小，因此适用于电缆长度可能变化的场合。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q120",
+      "type": "judge",
+      "stem": "霍尔元件的灵敏度仅取决于材料的霍尔系数，与元件的厚度无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    }
+  ],
+  "questionCount": 120,
+  "singleCount": 86,
+  "multipleCount": 2,
+  "judgeCount": 32,
+  "fillCount": 0,
+  "shortCount": 0
+}
