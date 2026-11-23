@@ -1025,6 +1025,10 @@ function adminShell(): string {
               <span class="status-text" id="ai-status"></span>
             </div>
 
+            <p class="field-note ai-scope-note">
+              ${icon('info', 14)} 只让 AI 返回题型、题干、选项和答案，不生成解析 / 知识点，减少长题库的输出量和超时风险；解析和知识点可在题目编辑器里补写。
+            </p>
+
             <details class="inline-details">
               <summary>${icon('info', 15)} 浏览器直连失败怎么办？</summary>
               <div>

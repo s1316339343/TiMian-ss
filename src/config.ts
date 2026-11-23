@@ -114,6 +114,6 @@ export const BANK_EMOJIS = [
 export const PAGE_SIZE_LIMITS = {
   maxPdfPages: 300,
   maxTextChars: 400_000,
-  // 每段越小，单次输出越不容易被 max_tokens 截断；150 题的 PDF 会分成更多段
-  chunkSize: 2800,
+  // 只让 AI 返回题目、不生成解析，单题输出更短；分段仍保持较小，避免长题库被 max_tokens 截断
+  chunkSize: 1800,
 };

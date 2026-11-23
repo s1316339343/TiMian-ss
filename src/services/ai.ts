@@ -45,28 +45,27 @@ export interface ParseOptions {
   onProgress?: (progress: ParseProgress) => void;
 }
 
-const SYSTEM_PROMPT = `你是「题面 TiMian」的题库结构化助手。用户会给你一段从考试 PDF 中提取出来的文本，请提取其中所有【单选题】【多选题】【判断题】【填空题】【简答题】，输出严格的 JSON。
+const SYSTEM_PROMPT = `你是「题面 TiMian」的题库提取助手。从文本中提取所有单选、多选、判断、填空、简答题，只输出严格 JSON。
 
-输出格式（只输出 JSON 本身，不要 Markdown 代码块，不要任何解释文字）：
+只允许这些字段：type、stem、options、answer。不要输出 analysis、knowledge、confidence、解释、Markdown 或任何其他文字。
+输出格式：
 {"questions":[
-  {"type":"single","stem":"单选题题干","options":["选项A文本","选项B文本","选项C文本","选项D文本"],"answer":"B","analysis":"简要解析","knowledge":"知识点","confidence":"high"},
-  {"type":"multiple","stem":"多选题题干","options":["选项A文本","选项B文本","选项C文本","选项D文本"],"answer":["A","C"],"analysis":"简要解析","knowledge":"知识点","confidence":"high"},
-  {"type":"judge","stem":"判断题题干","options":["正确","错误"],"answer":"正确","analysis":"简要解析","confidence":"high"},
-  {"type":"fill","stem":"ZigBee 数据链路层分成 LLC 和（   ）两个子层。","answer":"MAC","analysis":"ZigBee 数据链路层分为 LLC 和 MAC 两个子层。","knowledge":"ZigBee 协议栈","confidence":"high"},
-  {"type":"short","stem":"简答题题干","answer":"参考答案原文","analysis":"评分要点","knowledge":"知识点","confidence":"high"}
+  {"type":"single","stem":"题干","options":["选项A","选项B","选项C","选项D"],"answer":"B"},
+  {"type":"multiple","stem":"题干","options":["选项A","选项B","选项C","选项D"],"answer":["A","C"]},
+  {"type":"judge","stem":"题干","options":["正确","错误"],"answer":"正确"},
+  {"type":"fill","stem":"ZigBee 数据链路层分成 LLC 和（   ）两个子层。","answer":"MAC"},
+  {"type":"short","stem":"题干","answer":"参考答案原文"}
 ]}
 
 规则：
-1. 只提取单选题、多选题、判断题、填空题、简答题。材料分析题、论述题、计算题一律跳过，不要输出。
-2. 题干必须完整、通顺：去掉题号（如“1.”“（1）”）、分值、“单选题”“多选题”“判断题”“填空题”“简答题”等标记，保留必要的单位、数字、引号与括号，不要改写题意。
-3. 单选题：type 固定为 "single"，options 为 2–6 个选项的纯文本数组，不要带“A.”“B、”这类前缀；answer 必须是单个选项字母（A/B/C/D…），且必须对应一个真实存在的选项。
-4. 多选题：type 固定为 "multiple"，options 为 2–6 个选项的纯文本数组；answer 为正确选项字母组成的数组（例如 ["A","C"]），必须列出全部正确选项，不要漏选；多选题至少有两个正确选项。
-5. 判断题：type 固定为 "judge"，options 固定为 ["正确","错误"]，answer 固定为 "正确" 或 "错误"。
-6. 填空题：type 固定为 "fill"，不要输出 options。原文括号里已经有答案时（如“ZigBee 数据链路层分成 LLC 和（ MAC ）两个子层”），题干把括号内容替换成空括号（   ），answer 必须是括号里的实际内容“MAC”；原文是下划线空格时，题干保留 ____，answer 填实际内容。绝对不要把 answer 写成 "____"、"（ ）"、"答案" 这类占位符。
-7. 简答题：type 固定为 "short"，不要输出 options；answer 为参考答案原文，原文没有参考答案时填空字符串；analysis 可写评分要点。简答题不参与自动判分。
-8. 若原文给出了答案，必须严格采用原文答案，confidence 设为 "high"；若原文没有答案，可以依据专业知识给出参考答案，confidence 设为 "low"。不要编造原文中不存在的题目。
-9. analysis 用一句话说明依据，不超过 60 字；简答题可以写 2–3 条要点。knowledge 为可选的知识点标签。
-10. 逐题输出，不要遗漏任何一道符合条件的题目，也不要重复。`;
+1. 只提取单选、多选、判断、填空、简答五类；材料分析、论述、计算题全部跳过。
+2. 题干完整、通顺，去掉题号、题型标记和分值；选择题 options 不带“A.”“B、”这类前缀；不要改写题意。
+3. 单选题 answer 为单个选项字母；多选题 answer 为正确选项字母数组，至少两个；判断题 options 固定 ["正确","错误"]，answer 为 "正确" 或 "错误"。
+4. 填空题不要 options：原文括号里已有答案时，题干改成空括号（   ），answer 填实际内容；下划线空格保留 ____，answer 填实际内容；绝对不要输出 "____"、"（ ）" 或 "答案" 作为 answer。
+5. 简答题不要 options，answer 为参考答案原文，没有就填空字符串。
+6. 答案优先采用原文；原文没有答案时可以给参考答案，但不要编造原文不存在的题目。
+7. 逐题输出全部题目，不要遗漏、不要重复；题目很多时优先保证题目完整，不要写解析或额外说明。
+8. 只输出 JSON 本身，不要 Markdown 代码块。`;
 
 /* ------------------------------------------------------------------ utils */
 
@@ -533,8 +532,6 @@ function normalizeResponse(json: unknown, sourceText = ''): NormalizedChunk {
         stem: inlineFill?.stem ?? stem,
         options: [],
         answer,
-        analysis: pickText(raw.analysis, raw.explanation, raw.explain, raw.parse, raw.comment),
-        knowledge: pickText(raw.knowledge, raw.knowledgePoint, raw.tag, raw.point),
         scored: true,
         confidence: inlineFill ? 'high' : missing ? 'low' : baseConfidence,
       });
@@ -554,8 +551,6 @@ function normalizeResponse(json: unknown, sourceText = ''): NormalizedChunk {
           stem,
           options: [],
           answer,
-          analysis: pickText(raw.analysis, raw.explanation, raw.explain, raw.parse, raw.comment),
-          knowledge: pickText(raw.knowledge, raw.knowledgePoint, raw.tag, raw.point),
           scored: true,
           confidence: isFillPlaceholder(answer) ? 'low' : baseConfidence,
         });
@@ -570,8 +565,6 @@ function normalizeResponse(json: unknown, sourceText = ''): NormalizedChunk {
         stem,
         options: [],
         answer: cleanAnswerText(rawAnswer),
-        analysis: pickText(raw.analysis, raw.explanation, raw.explain, raw.parse, raw.comment),
-        knowledge: pickText(raw.knowledge, raw.knowledgePoint, raw.tag, raw.point),
         scored: false,
         confidence: baseConfidence === 'high' && !rawAnswer ? 'low' : baseConfidence,
       });
@@ -608,8 +601,6 @@ function normalizeResponse(json: unknown, sourceText = ''): NormalizedChunk {
       stem,
       options: finalOptions,
       answer,
-      analysis: pickText(raw.analysis, raw.explanation, raw.explain, raw.parse, raw.comment),
-      knowledge: pickText(raw.knowledge, raw.knowledgePoint, raw.tag, raw.point),
       scored: true,
       confidence: forceLow || (baseConfidence === 'high' && !answer) ? 'low' : baseConfidence,
     });
@@ -685,7 +676,7 @@ async function parseChunk(
         { role: 'system', content: SYSTEM_PROMPT },
         {
           role: 'user',
-          content: `以下是从 PDF 中提取的文本，请提取其中的单选题、多选题、判断题、填空题和简答题。必须逐题输出全部题目，不要只输出前一部分，也不要因为题目较多而省略；如果原文包含多套题，也要全部提取。填空题的 answer 必须是原文括号/空格中的实际内容，不能输出 "____" 或空括号。\n\n${text}`,
+          content: `以下是从 PDF 中提取的文本。请提取全部单选、多选、判断、填空、简答题，只返回题目字段 type/stem/options/answer，不要解析、知识点、confidence 或解释。题目很多时优先保证逐题完整，不要省略；多套题也要全部提取。填空题 answer 必须是原文括号/空格中的实际内容。\n\n${text}`,
         },
       ],
       options.signal,
