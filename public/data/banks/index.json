@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T07:25:58.498Z",
+  "updatedAt": "2026-11-28T08:20:34.132Z",
   "banks": [
+    {
+      "id": "bank-mwstnz9r2eb5gqws2r28",
+      "title": "传感器 选择题判断题合集",
+      "description": "",
+      "category": "2026沧交物联网（专升本）考试题",
+      "emoji": "📘",
+      "color": "blue",
+      "source": "传感器-选择题判断题合集.pdf",
+      "file": "bank-mwstnz9r2eb5gqws2r28.json",
+      "questionCount": 120,
+      "singleCount": 88,
+      "multipleCount": 0,
+      "judgeCount": 32,
+      "fillCount": 0,
+      "shortCount": 0,
+      "judgeMode": "immediate",
+      "createdAt": "2026-11-23T05:29:06.666Z",
+      "updatedAt": "2026-11-28T08:19:24.542Z"
+    },
     {
       "id": "bank-mwzr9zdd1on1n4josgeg",
       "title": "习思想题库合集 第1至17章",
@@ -19,25 +38,6 @@
       "shortCount": 0,
       "createdAt": "2026-11-28T01:59:10.799Z",
       "updatedAt": "2026-11-28T02:19:44.830Z"
-    },
-    {
-      "id": "bank-mwstnz9r2eb5gqws2r28",
-      "title": "传感器 选择题判断题合集",
-      "description": "",
-      "category": "传感器",
-      "emoji": "📘",
-      "color": "blue",
-      "source": "传感器-选择题判断题合集.pdf",
-      "file": "bank-mwstnz9r2eb5gqws2r28.json",
-      "questionCount": 120,
-      "singleCount": 86,
-      "multipleCount": 2,
-      "judgeCount": 32,
-      "fillCount": 0,
-      "shortCount": 0,
-      "createdAt": "2026-11-23T05:29:06.666Z",
-      "updatedAt": "2026-11-28T07:25:58.498Z",
-      "judgeMode": "immediate"
     },
     {
       "id": "bank-mvw35hauesg0zm1e0po27",

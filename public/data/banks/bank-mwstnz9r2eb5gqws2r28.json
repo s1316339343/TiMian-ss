@@ -2,13 +2,14 @@
   "id": "bank-mwstnz9r2eb5gqws2r28",
   "title": "传感器 选择题判断题合集",
   "description": "",
-  "category": "传感器",
+  "category": "2026沧交物联网（专升本）考试题",
   "emoji": "📘",
   "color": "blue",
   "source": "传感器-选择题判断题合集.pdf",
   "file": "bank-mwstnz9r2eb5gqws2r28.json",
   "createdAt": "2026-11-23T05:29:06.666Z",
-  "updatedAt": "2026-11-28T07:25:58.498Z",
+  "updatedAt": "2026-11-28T08:19:24.542Z",
+  "judgeMode": "immediate",
   "questions": [
     {
       "id": "q1",
@@ -1188,7 +1189,7 @@
     },
     {
       "id": "q43",
-      "type": "multiple",
+      "type": "single",
       "stem": "根据测量原理的不同，电容式传感器主要分为哪三种类型?( )",
       "options": [
         {
@@ -1212,7 +1213,7 @@
       "analysis": "",
       "knowledge": "",
       "scored": true,
-      "confidence": "low"
+      "confidence": "high"
     },
     {
       "id": "q44",
@@ -1412,7 +1413,7 @@
     },
     {
       "id": "q51",
-      "type": "multiple",
+      "type": "single",
       "stem": "典型的变磁阻式传感器主要由以下哪三部分组成？( )",
       "options": [
         {
@@ -3116,10 +3117,9 @@
     }
   ],
   "questionCount": 120,
-  "singleCount": 86,
-  "multipleCount": 2,
+  "singleCount": 88,
+  "multipleCount": 0,
   "judgeCount": 32,
   "fillCount": 0,
-  "shortCount": 0,
-  "judgeMode": "immediate"
+  "shortCount": 0
 }
