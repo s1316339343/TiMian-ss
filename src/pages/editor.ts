@@ -1,5 +1,5 @@
 import { APP, BANK_COLORS, BANK_EMOJIS } from '../config';
-import type { Bank, BankSummary, Question, QuestionType } from '../types';
+import type { Bank, BankSummary, JudgeMode, Question, QuestionType } from '../types';
 import { isAdmin, logout } from '../services/auth';
 import {
   bankFilePayload,
@@ -31,6 +31,7 @@ interface EditorMeta {
   emoji: string;
   color: string;
   source: string;
+  judgeMode: JudgeMode;
   createdAt: string;
 }
 
@@ -52,6 +53,7 @@ function newMeta(): EditorMeta {
     emoji: '📘',
     color: 'blue',
     source: '手动创建',
+    judgeMode: 'submit',
     createdAt: nowISO(),
   };
 }
@@ -129,6 +131,7 @@ export async function renderEditor(
           emoji: bank.emoji ?? '📘',
           color: bank.color ?? 'blue',
           source: bank.source ?? '',
+          judgeMode: bank.judgeMode === 'immediate' ? 'immediate' : 'submit',
           createdAt: bank.createdAt,
         }
       : newMeta(),
@@ -151,6 +154,7 @@ export async function renderEditor(
     qs<HTMLTextAreaElement>('#editor-desc', root)!.value = state.meta.description;
     qs<HTMLSelectElement>('#editor-emoji', root)!.value = state.meta.emoji;
     qs<HTMLSelectElement>('#editor-color', root)!.value = state.meta.color;
+    qs<HTMLSelectElement>('#editor-judge-mode', root)!.value = state.meta.judgeMode;
     const remoteNote = qs<HTMLElement>('#editor-remote-note', root);
     if (remoteNote) remoteNote.hidden = !state.remote;
   };
@@ -192,6 +196,7 @@ export async function renderEditor(
           updatedAt: nowISO(),
           local: !state.remote,
           remote: state.remote,
+          judgeMode: state.meta.judgeMode,
         },
         ...banks,
       ];
@@ -202,7 +207,7 @@ export async function renderEditor(
         (item) =>
           `<option value="${esc(item.id)}">${esc(item.title || '未命名题库')}${
             item.local ? '（本机）' : item.remote ? '（线上）' : ''
-          } · ${item.questionCount} 题</option>`,
+          }${item.judgeMode === 'immediate' ? ' · 即时判题' : ''} · ${item.questionCount} 题</option>`,
       ),
     ].join('');
     bankSelect.value = state.meta.id;
@@ -250,6 +255,7 @@ export async function renderEditor(
       file: `${state.meta.id}.json`,
       createdAt: state.meta.createdAt,
       updatedAt: nowISO(),
+      judgeMode: state.meta.judgeMode,
       questions,
       ...counts,
     };
@@ -445,6 +451,11 @@ export async function renderEditor(
       state.dirty = true;
       return;
     }
+    if (target instanceof HTMLSelectElement && target.id === 'editor-judge-mode') {
+      state.meta.judgeMode = target.value === 'immediate' ? 'immediate' : 'submit';
+      state.dirty = true;
+      return;
+    }
 
     const qi = Number(target.dataset.qi);
     const question = state.questions[qi];
@@ -606,6 +617,13 @@ function editorShell(state: EditorState): string {
               <span class="field-label">配色</span>
               <select id="editor-color" class="select">
                 ${colors.map((color) => `<option value="${esc(color)}"${color === state.meta.color ? ' selected' : ''}>${esc(color)}</option>`).join('')}
+              </select>
+            </label>
+            <label class="field">
+              <span class="field-label">判题方式</span>
+              <select id="editor-judge-mode" class="select">
+                <option value="submit"${state.meta.judgeMode === 'submit' ? ' selected' : ''}>交卷后统一判分</option>
+                <option value="immediate"${state.meta.judgeMode === 'immediate' ? ' selected' : ''}>作答后立即显示对错</option>
               </select>
             </label>
             <label class="field field-wide">

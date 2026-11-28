@@ -8,7 +8,7 @@
   "source": "传感器-选择题判断题合集.pdf",
   "file": "bank-mwstnz9r2eb5gqws2r28.json",
   "createdAt": "2026-11-23T05:29:06.666Z",
-  "updatedAt": "2026-11-23T05:52:25.299Z",
+  "updatedAt": "2026-11-28T07:25:58.498Z",
   "questions": [
     {
       "id": "q1",
@@ -3120,5 +3120,6 @@
   "multipleCount": 2,
   "judgeCount": 32,
   "fillCount": 0,
-  "shortCount": 0
+  "shortCount": 0,
+  "judgeMode": "immediate"
 }

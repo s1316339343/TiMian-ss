@@ -1466,6 +1466,7 @@ function buildBank(state: AdminState): Bank {
     file: `${state.meta.id}.json`,
     createdAt: state.meta.createdAt,
     updatedAt: nowISO(),
+    judgeMode: 'submit',
     questions,
     ...counts,
     meta: {
@@ -1700,6 +1701,7 @@ function libraryRow(bank: BankSummary): string {
   const badges = [
     bank.remote ? '<em class="lib-badge is-remote">线上</em>' : '',
     bank.local ? '<em class="lib-badge is-local">本机草稿</em>' : '',
+    bank.judgeMode === 'immediate' ? '<em class="lib-badge is-instant">即时判题</em>' : '',
   ].join('');
   const counts = `${formatNumber(bank.questionCount)} 题 · 单选 ${bank.singleCount}${
     bank.multipleCount ? ` · 多选 ${bank.multipleCount}` : ''

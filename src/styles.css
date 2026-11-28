@@ -1698,6 +1698,14 @@ svg {
   font-weight: 600;
 }
 
+.quiz-mode.is-instant {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: var(--green-soft);
+  color: var(--green);
+}
+
 .quiz-top-actions {
   display: flex;
   align-items: center;
@@ -1928,6 +1936,165 @@ svg {
   transform: scale(1);
 }
 
+.option.is-correct {
+  border-color: var(--green-line);
+  background: var(--green-soft);
+  box-shadow: inset 0 0 0 1px var(--green-line);
+}
+
+.option.is-correct .option-key {
+  border-color: var(--green);
+  background: var(--green);
+  color: #fff;
+}
+
+.option.is-correct .option-text {
+  color: #166534;
+  font-weight: 600;
+}
+
+.option.is-correct .option-mark {
+  background: var(--green);
+  opacity: 1;
+  transform: scale(1);
+}
+
+.option.is-picked-wrong {
+  border-color: var(--red-line);
+  background: var(--red-soft);
+  box-shadow: inset 0 0 0 1px var(--red-line);
+}
+
+.option.is-picked-wrong .option-key {
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff;
+}
+
+.option.is-picked-wrong .option-text {
+  color: #991b1b;
+  font-weight: 600;
+}
+
+.option.is-picked-wrong .option-mark {
+  background: var(--red);
+  opacity: 1;
+  transform: scale(1);
+}
+
+.option.is-locked {
+  cursor: default;
+}
+
+.option:disabled {
+  opacity: 1;
+}
+
+.instant-check {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.instant-check span {
+  color: var(--text-3);
+  font-size: 11.5px;
+}
+
+.instant-feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 15px;
+  padding: 13px 15px;
+  border: 1px solid;
+  border-radius: 12px;
+}
+
+.instant-feedback.is-correct {
+  border-color: var(--green-line);
+  background: var(--green-soft);
+}
+
+.instant-feedback.is-wrong {
+  border-color: var(--red-line);
+  background: var(--red-soft);
+}
+
+.instant-symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.instant-feedback.is-correct .instant-symbol {
+  color: var(--green);
+}
+
+.instant-feedback.is-wrong .instant-symbol {
+  color: var(--red);
+}
+
+.instant-copy {
+  min-width: 0;
+}
+
+.instant-copy b {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.instant-feedback.is-correct .instant-copy b {
+  color: #166534;
+}
+
+.instant-feedback.is-wrong .instant-copy b {
+  color: #991b1b;
+}
+
+.instant-copy p {
+  margin-top: 4px;
+  color: var(--text-2);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.instant-copy strong {
+  color: var(--text);
+}
+
+.instant-analysis {
+  padding-top: 6px;
+  border-top: 1px dashed var(--line);
+}
+
+.instant-knowledge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-3) !important;
+}
+
+.q-hint-instant {
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary-700);
+  font-weight: 600;
+}
+
+.q-hint-instant.is-checked {
+  background: #f1f5f9;
+  color: var(--text-3);
+}
+
 .q-end {
   margin-top: 20px;
   padding: 10px 13px;
@@ -2148,6 +2315,25 @@ svg {
   font-weight: 700;
 }
 
+.sheet-cell.is-instant-correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: #15803d;
+  font-weight: 700;
+}
+
+.sheet-cell.is-instant-wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+  color: var(--red);
+  font-weight: 700;
+}
+
+.sheet-cell.is-instant-correct.is-current,
+.sheet-cell.is-instant-wrong.is-current {
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
 .sheet-cell.is-short {
   border-style: dashed;
   color: var(--text-3);
@@ -2240,6 +2426,16 @@ svg {
   border-style: dashed;
   border-color: var(--amber);
   background: transparent;
+}
+
+.dot.is-correct {
+  border-color: var(--green);
+  background: var(--green);
+}
+
+.dot.is-wrong {
+  border-color: var(--red);
+  background: var(--red);
 }
 
 .sheet-tip {
@@ -2526,6 +2722,19 @@ svg {
   border-radius: 9px;
   background: var(--amber-soft);
   color: #92400e;
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+.result-instant-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  margin-top: 9px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--primary-soft);
+  color: var(--primary-700);
   font-size: 11.5px;
   line-height: 1.6;
 }
@@ -3864,6 +4073,11 @@ svg {
 .lib-badge.is-local {
   background: var(--amber-soft);
   color: #92400e;
+}
+
+.lib-badge.is-instant {
+  background: var(--primary-soft);
+  color: var(--primary-700);
 }
 
 .editor-entry {

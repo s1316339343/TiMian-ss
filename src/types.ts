@@ -1,6 +1,9 @@
 /** 题目类型：单选 / 多选 / 判断 / 填空 / 简答 */
 export type QuestionType = 'single' | 'multiple' | 'judge' | 'fill' | 'short';
 
+/** 判题方式：交卷后统一判分 / 作答后立即判题 */
+export type JudgeMode = 'submit' | 'immediate';
+
 export interface QuestionOption {
   /** 选项标识，A / B / C ... */
   key: string;
@@ -49,6 +52,8 @@ export interface BankMeta {
   judgeCount: number;
   fillCount?: number;
   shortCount?: number;
+  /** 判题方式；缺省为交卷后统一判分 */
+  judgeMode?: JudgeMode;
   createdAt: string;
   updatedAt: string;
 }

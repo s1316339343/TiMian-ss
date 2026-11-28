@@ -62,6 +62,7 @@ const title = (typeof raw.title === 'string' && raw.title.trim()) || id;
 const now = new Date().toISOString();
 const createdAt = typeof raw.createdAt === 'string' && raw.createdAt ? raw.createdAt : now;
 const updatedAt = typeof raw.updatedAt === 'string' && raw.updatedAt ? raw.updatedAt : now;
+const judgeMode = raw.judgeMode === 'immediate' ? 'immediate' : 'submit';
 
 const bank = {
   id,
@@ -74,6 +75,7 @@ const bank = {
   file,
   createdAt,
   updatedAt,
+  judgeMode,
   questions,
   ...counts,
   ...(raw.meta && typeof raw.meta === 'object' ? { meta: raw.meta } : {}),
@@ -94,6 +96,7 @@ const meta = {
   judgeCount: counts.judgeCount,
   fillCount: counts.fillCount,
   shortCount: counts.shortCount,
+  judgeMode,
   createdAt,
   updatedAt,
 };

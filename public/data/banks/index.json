@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T02:20:36.520Z",
+  "updatedAt": "2026-11-28T07:25:58.498Z",
   "banks": [
     {
       "id": "bank-mwzr9zdd1on1n4josgeg",
@@ -36,7 +36,8 @@
       "fillCount": 0,
       "shortCount": 0,
       "createdAt": "2026-11-23T05:29:06.666Z",
-      "updatedAt": "2026-11-23T05:52:25.299Z"
+      "updatedAt": "2026-11-28T07:25:58.498Z",
+      "judgeMode": "immediate"
     },
     {
       "id": "bank-mvw35hauesg0zm1e0po27",

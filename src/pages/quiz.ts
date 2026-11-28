@@ -1,5 +1,5 @@
 import { APP, PASS_SCORE } from '../config';
-import type { Bank, Question } from '../types';
+import type { Bank, JudgeMode, Question } from '../types';
 import { loadBankById } from '../services/bankRepo';
 import { brandMark } from '../ui/layout';
 import { confirmDialog, esc, icon, qs, qsa, toast } from '../utils/dom';
@@ -73,8 +73,10 @@ export async function renderQuiz(
 class QuizApp {
   private readonly root: HTMLElement;
   private readonly bank: Bank;
+  private readonly judgeMode: JudgeMode;
   private questions: Question[];
   private answers = new Map<string, string>();
+  private checked = new Set<string>();
   private shortAnswers = new Map<string, string>();
   private revealed = new Set<string>();
   private index = 0;
@@ -89,6 +91,7 @@ class QuizApp {
   constructor(root: HTMLElement, bank: Bank) {
     this.root = root;
     this.bank = bank;
+    this.judgeMode = bank.judgeMode === 'immediate' ? 'immediate' : 'submit';
     this.questions = bank.questions;
 
     this.renderShell();
@@ -153,8 +156,12 @@ class QuizApp {
     const total = this.questions.length;
     const objectiveTotal = this.objectiveTotal;
     const unscoredTotal = this.unscoredTotal;
+    const immediate = this.judgeMode === 'immediate';
     const unscoredLegend = unscoredTotal
       ? '<span><i class="dot is-unscored"></i>不计分</span>'
+      : '';
+    const instantLegend = immediate
+      ? '<span><i class="dot is-correct"></i>答对</span><span><i class="dot is-wrong"></i>答错</span>'
       : '';
     const sheetNote = unscoredTotal
       ? `<p class="sheet-short-note">${unscoredTotal} 题 · 不计分</p>`
@@ -169,6 +176,7 @@ class QuizApp {
               <h1 class="quiz-title" title="${esc(this.bank.title)}">${esc(this.bank.title)}</h1>
               <p class="quiz-sub">
                 ${this.modeLabel ? `<span class="quiz-mode">${esc(this.modeLabel)}</span>` : ''}
+                ${immediate ? `<span class="quiz-mode is-instant">${icon('zap', 13)} 即时判题</span>` : ''}
                 <span>共 ${total} 题</span>
                 ${
                   unscoredTotal
@@ -212,11 +220,12 @@ class QuizApp {
                 <span><i class="dot is-answered"></i>已答</span>
                 <span><i class="dot"></i>未答</span>
                 <span><i class="dot is-current"></i>当前</span>
+                ${instantLegend}
                 ${unscoredLegend}
               </div>
               ${sheetNote}
               <button type="button" class="btn btn-primary btn-block" data-act="submit">交卷</button>
-              <p class="sheet-tip">交卷后查看得分与逐题解析${unscoredTotal ? '（含不计分题）' : ''}</p>
+              <p class="sheet-tip">${immediate ? '作答后立即显示对错；交卷后查看总分与逐题解析' : '交卷后查看得分与逐题解析'}${unscoredTotal ? '（含不计分题）' : ''}</p>
             </div>
           </aside>
         </main>
@@ -237,6 +246,7 @@ class QuizApp {
               <span><i class="dot is-answered"></i>已答</span>
               <span><i class="dot"></i>未答</span>
               <span><i class="dot is-current"></i>当前</span>
+              ${instantLegend}
               ${unscoredLegend}
             </div>
             ${sheetNote}
@@ -267,30 +277,71 @@ class QuizApp {
     const isMultiple = question.type === 'multiple';
     const isUnscored = !isScoredQuestion(question);
     const isLast = this.index === this.questions.length - 1;
+    const immediate = this.judgeMode === 'immediate';
+    const checked = immediate && this.checked.has(question.id);
+    const expected = answerKeys(question);
     const chosen = chosenKeys(question, this.answers.get(question.id));
 
     const options = question.options
       .map((option) => {
         const active = chosen.includes(option.key);
+        const correctOption = checked && expected.includes(option.key);
+        const wrongPick = checked && active && !correctOption;
+        const classes = [
+          'option',
+          active ? 'is-selected' : '',
+          correctOption ? 'is-correct' : '',
+          wrongPick ? 'is-picked-wrong' : '',
+          checked ? 'is-locked' : '',
+        ]
+          .filter(Boolean)
+          .join(' ');
         const keyText = question.type === 'judge' ? (option.key === 'A' ? '对' : '错') : option.key;
+        const mark = checked
+          ? correctOption
+            ? icon('check', 15)
+            : wrongPick
+              ? icon('x', 15)
+              : ''
+          : icon('check', 15);
         return `
           <button
             type="button"
-            class="option${active ? ' is-selected' : ''}"
+            class="${classes}"
             data-act="option"
             data-key="${esc(option.key)}"
             role="${isMultiple ? 'checkbox' : 'radio'}"
             aria-checked="${active}"
+            ${checked ? 'disabled' : ''}
           >
             <span class="option-key">${keyText}</span>
             <span class="option-text">${esc(option.text)}</span>
-            <span class="option-mark" aria-hidden="true">${icon('check', 15)}</span>
+            <span class="option-mark" aria-hidden="true">${mark}</span>
           </button>`;
       })
       .join('');
 
     const shortBlock = isShort ? this.shortBlock(question) : '';
-    const fillBlock = isFill ? this.fillBlock(question) : '';
+    const fillBlock = isFill ? this.fillBlock(question, checked) : '';
+    const feedback = checked ? this.instantFeedback(question) : '';
+    const checkButton =
+      immediate && !checked && !isShort && (isMultiple || isFill)
+        ? `<div class="instant-check">
+             <button type="button" class="btn btn-primary btn-sm" data-act="check-answer">${icon('check', 16)} 确认答案</button>
+             <span>确认后立即显示对错，不能修改</span>
+           </div>`
+        : '';
+    const instantHint = immediate
+      ? checked
+        ? `<p class="q-hint q-hint-instant is-checked">已判题，答案已锁定</p>`
+        : isShort
+          ? ''
+          : isMultiple
+            ? `<p class="q-hint q-hint-instant">选好全部选项后点「确认答案」立即判题</p>`
+            : isFill
+              ? `<p class="q-hint q-hint-instant">填写后点「确认答案」立即判题</p>`
+              : `<p class="q-hint q-hint-instant">选择后立即判题，不能修改</p>`
+      : '';
 
     body.innerHTML = `
       <article class="question is-${question.type}">
@@ -316,6 +367,8 @@ class QuizApp {
               ? fillBlock
               : `<div class="options" role="${isMultiple ? 'group' : 'radiogroup'}" aria-label="选项">${options}</div>`
         }
+        ${checkButton}
+        ${feedback}
         ${
           isMultiple
             ? isUnscored
@@ -328,9 +381,12 @@ class QuizApp {
             ? '<p class="q-hint q-hint-unscored">本题不计分，仅作练习；不计入总分和错题</p>'
             : ''
         }
+        ${instantHint}
         ${
           isFill
-            ? `<p class="q-hint only-desktop">按 Enter ${isLast ? '交卷' : '进入下一题'}</p>`
+            ? `<p class="q-hint only-desktop">按 Enter ${
+                immediate && !checked ? '确认答案' : isLast ? '交卷' : '进入下一题'
+              }</p>`
             : ''
         }
         ${
@@ -348,7 +404,7 @@ class QuizApp {
       </article>`;
   }
 
-  private fillBlock(question: Question): string {
+  private fillBlock(question: Question, locked = false): string {
     const value = this.answers.get(question.id) ?? '';
     return `
       <div class="fill-answer">
@@ -361,9 +417,38 @@ class QuizApp {
           placeholder="填写答案"
           autocomplete="off"
           spellcheck="false"
+          ${locked ? 'disabled' : ''}
         />
-        <p class="fill-hint">${icon('info', 14)} 按文本比对：忽略空格、大小写和首尾标点</p>
+        <p class="fill-hint">${locked ? '已判题，答案已锁定' : `${icon('info', 14)} 按文本比对：忽略空格、大小写和首尾标点`}</p>
       </div>`;
+  }
+
+  private instantFeedback(question: Question): string {
+    const chosen = this.answers.get(question.id) ?? '';
+    const correct = isCorrectChoice(question, chosen);
+    const isText = question.type === 'fill';
+    const chosenText = isText
+      ? chosen.trim() || '未作答'
+      : chosenKeys(question, chosen).map((key) => optionKeyLabel(question, key)).join('、') || '未作答';
+    const correctText = isText
+      ? question.answer.trim() || '未设置'
+      : answerKeys(question).map((key) => optionKeyLabel(question, key)).join('、') || '未设置';
+    const scored = isScoredQuestion(question);
+
+    return `
+      <section class="instant-feedback ${correct ? 'is-correct' : 'is-wrong'}" role="status">
+        <span class="instant-symbol">${icon(correct ? 'check-circle' : 'x', 22)}</span>
+        <div class="instant-copy">
+          <b>${correct ? '回答正确' : '回答错误'}${scored ? '' : ' · 本题不计分'}</b>
+          <p>你的答案：<strong>${esc(chosenText)}</strong> · 正确答案：<strong>${esc(correctText)}</strong></p>
+          ${question.analysis ? `<p class="instant-analysis">${esc(question.analysis)}</p>` : ''}
+          ${
+            question.knowledge
+              ? `<p class="instant-knowledge">${icon('target', 14)} ${esc(question.knowledge)}</p>`
+              : ''
+          }
+        </div>
+      </section>`;
   }
 
   private shortBlock(question: Question): string {
@@ -428,6 +513,9 @@ class QuizApp {
         const revealed = isShort && this.revealed.has(question.id);
         const drafted = isShort && Boolean(this.shortAnswers.get(question.id)?.trim());
         const current = index === this.index;
+        const instantChecked = this.judgeMode === 'immediate' && this.checked.has(question.id);
+        const instantCorrect =
+          instantChecked && isCorrectChoice(question, this.answers.get(question.id));
         const classes = [
           'sheet-cell',
           answered ? 'is-answered' : '',
@@ -435,13 +523,20 @@ class QuizApp {
           isUnscored ? 'is-unscored' : '',
           revealed ? 'is-revealed' : '',
           drafted && !revealed ? 'is-drafted' : '',
+          instantChecked ? (instantCorrect ? 'is-instant-correct' : 'is-instant-wrong') : '',
           current ? 'is-current' : '',
         ]
           .filter(Boolean)
           .join(' ');
         return `<button type="button" class="${classes}" data-act="jump" data-index="${index}" aria-label="第 ${index + 1} 题${
           isShort ? '（简答题，不计分）' : isUnscored ? '（不计分）' : ''
-        }" title="${isUnscored ? '不计分题' : `第 ${index + 1} 题`}">${index + 1}</button>`;
+        }" title="${
+          instantChecked
+            ? `即时判题 · ${instantCorrect ? '答对' : '答错'}`
+            : isUnscored
+              ? '不计分题'
+              : `第 ${index + 1} 题`
+        }">${index + 1}</button>`;
       })
       .join('');
 
@@ -474,17 +569,47 @@ class QuizApp {
     const question = this.current;
     if (!question || question.type === 'short' || question.type === 'fill') return;
     if (!question.options.some((option) => option.key === key)) return;
+    if (this.judgeMode === 'immediate' && this.checked.has(question.id)) return;
 
     if (question.type === 'multiple') {
       const keys = chosenKeys(question, this.answers.get(question.id));
       const next = keys.includes(key) ? keys.filter((item) => item !== key) : [...keys, key].sort();
       if (next.length) this.answers.set(question.id, next.join(','));
       else this.answers.delete(question.id);
-    } else {
-      this.answers.set(question.id, key);
+      this.paintOptions();
+      this.paintSheet();
+      return;
     }
 
-    this.paintOptions();
+    this.answers.set(question.id, key);
+    if (this.judgeMode === 'immediate') {
+      this.checked.add(question.id);
+      this.renderQuestion();
+      this.paintMeta();
+    } else {
+      this.paintOptions();
+    }
+    this.paintSheet();
+  }
+
+  private checkAnswer(): void {
+    if (this.submitted) return;
+    const question = this.current;
+    if (
+      !question ||
+      this.judgeMode !== 'immediate' ||
+      question.type === 'short' ||
+      this.checked.has(question.id)
+    ) {
+      return;
+    }
+    if (!this.answers.get(question.id)?.trim()) {
+      toast(question.type === 'fill' ? '请先填写答案' : '请先选择答案');
+      return;
+    }
+    this.checked.add(question.id);
+    this.renderQuestion();
+    this.paintMeta();
     this.paintSheet();
   }
 
@@ -585,6 +710,7 @@ class QuizApp {
     this.questions = questions;
     this.modeLabel = modeLabel;
     this.answers = new Map();
+    this.checked = new Set();
     this.shortAnswers = new Map();
     this.revealed = new Set();
     this.index = 0;
@@ -630,6 +756,10 @@ class QuizApp {
           result.shortTotal ? `（其中简答 ${result.shortTotal} 题）` : ''
         }${result.shortRevealed ? ` · 已查看 ${result.shortRevealed} 题参考答案` : ''}</p>`
       : '';
+    const instantNote =
+      this.judgeMode === 'immediate'
+        ? `<p class="result-instant-note">${icon('zap', 14)} 本套题采用即时判题：作答后已立即显示每道题的对错；以下仍会统计总分和逐题解析。</p>`
+        : '';
 
     this.root.innerHTML = `
       <div class="page result-page">
@@ -665,6 +795,7 @@ class QuizApp {
                 }
               </p>
               ${unscoredNote}
+              ${instantNote}
               <div class="result-metrics">
                 <div><span>正确率</span><b>${
                   hasObjective ? `${percent(result.correct, result.objectiveTotal)}%` : '—'
@@ -926,6 +1057,9 @@ class QuizApp {
       case 'option':
         this.select(actionEl.dataset.key ?? '');
         break;
+      case 'check-answer':
+        this.checkAnswer();
+        break;
       case 'prev':
         this.go(-1);
         break;
@@ -999,6 +1133,7 @@ class QuizApp {
     if (action === 'fill-input') {
       const question = this.current;
       if (!question || question.type !== 'fill') return;
+      if (this.judgeMode === 'immediate' && this.checked.has(question.id)) return;
       if (target.value.trim()) this.answers.set(question.id, target.value);
       else this.answers.delete(question.id);
       this.paintSheet();
@@ -1022,9 +1157,27 @@ class QuizApp {
 
     if (targetEl?.dataset.act === 'fill-input' && event.key === 'Enter') {
       event.preventDefault();
+      if (this.judgeMode === 'immediate' && !this.checked.has(this.current?.id ?? '')) {
+        this.checkAnswer();
+        return;
+      }
       if (this.index >= this.questions.length - 1) void this.submit();
       else this.go(1);
       return;
+    }
+
+    if (event.key === 'Enter' && this.judgeMode === 'immediate') {
+      const question = this.current;
+      if (
+        question &&
+        (question.type === 'multiple' || question.type === 'fill') &&
+        !this.checked.has(question.id) &&
+        this.answers.get(question.id)?.trim()
+      ) {
+        event.preventDefault();
+        this.checkAnswer();
+        return;
+      }
     }
 
     const tag = targetEl?.tagName;

@@ -69,6 +69,7 @@ export function toMeta(bank: Bank): BankMeta {
     ...counts,
     createdAt: bank.createdAt,
     updatedAt: bank.updatedAt,
+    judgeMode: bank.judgeMode,
   };
 }
 
@@ -207,6 +208,7 @@ export function normalizeBank(raw: unknown, fallbackId?: string): Bank | null {
     source: typeof obj.source === 'string' ? obj.source : '',
     file: typeof obj.file === 'string' && obj.file ? obj.file : fallbackId ? `${fallbackId}.json` : '',
     ...counts,
+    judgeMode: obj.judgeMode === 'immediate' ? 'immediate' : 'submit',
     createdAt,
     updatedAt,
     questions,
@@ -359,6 +361,7 @@ export function bankFilePayload(bank: Bank): string {
       source: bank.source ?? '',
       createdAt: bank.createdAt,
       updatedAt: bank.updatedAt,
+      judgeMode: bank.judgeMode ?? 'submit',
       meta: bank.meta,
       questions: bank.questions,
     },
