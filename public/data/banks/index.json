@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23T05:53:53.719Z",
+  "updatedAt": "2026-11-28T02:10:05.834Z",
   "banks": [
+    {
+      "id": "bank-mwzr9zdd1on1n4josgeg",
+      "title": "习思想题库合集 第1至17章",
+      "description": "",
+      "category": "习思想",
+      "emoji": "📘",
+      "color": "blue",
+      "source": "习思想题库合集_第1至17章.pdf",
+      "file": "bank-mwzr9zdd1on1n4josgeg.json",
+      "questionCount": 293,
+      "singleCount": 175,
+      "multipleCount": 2,
+      "judgeCount": 116,
+      "fillCount": 0,
+      "shortCount": 0,
+      "createdAt": "2026-11-28T01:59:10.799Z",
+      "updatedAt": "2026-11-28T02:08:46.095Z"
+    },
     {
       "id": "bank-mwstnz9r2eb5gqws2r28",
       "title": "传感器 选择题判断题合集",
