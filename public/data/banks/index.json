@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T08:22:11.493Z",
+  "updatedAt": "2026-12-20T05:46:02.562Z",
   "banks": [
+    {
+      "id": "bank-mxve7ay0etqpm23w2vv0",
+      "title": "Python期末考试客观题",
+      "description": "",
+      "category": "2026沧交物联网（专升本）考试题",
+      "emoji": "📘",
+      "color": "blue",
+      "source": "z-Python.pdf",
+      "file": "bank-mxve7ay0etqpm23w2vv0.json",
+      "questionCount": 100,
+      "singleCount": 40,
+      "multipleCount": 20,
+      "judgeCount": 40,
+      "fillCount": 0,
+      "shortCount": 0,
+      "judgeMode": "immediate",
+      "createdAt": "2026-12-20T05:17:53.416Z",
+      "updatedAt": "2026-12-20T05:25:57.921Z"
+    },
     {
       "id": "bank-mwzr9zdd1on1n4josgeg",
       "title": "习思想题库合集 第1至17章",
