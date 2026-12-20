@@ -1,0 +1,3061 @@
+{
+  "id": "bank-mxvekwuv1nzjwnzwz4f00",
+  "title": "单片机期末考试客观题",
+  "description": "",
+  "category": "2026沧交物联网（专升本）考试题",
+  "emoji": "📘",
+  "color": "blue",
+  "source": "z-单片机.pdf",
+  "file": "bank-mxvekwuv1nzjwnzwz4f00.json",
+  "createdAt": "2026-12-20T05:29:01.587Z",
+  "updatedAt": "2026-12-20T05:31:00.449Z",
+  "judgeMode": "immediate",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "stem": "STM32 的 GPIO 推挽输出模式中，输出高电平时（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "上管导通下管截止"
+        },
+        {
+          "key": "B",
+          "text": "下管导通上管截止"
+        },
+        {
+          "key": "C",
+          "text": "两管都导通"
+        },
+        {
+          "key": "D",
+          "text": "两管都截止"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "stem": "MCS-51 单片机采用哈佛结构，指的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "程序存储器与数据存储器分开"
+        },
+        {
+          "key": "B",
+          "text": "只有程序存储器"
+        },
+        {
+          "key": "C",
+          "text": "只有数据存储器"
+        },
+        {
+          "key": "D",
+          "text": "程序与数据放在同一空间"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "stem": "串行通信中，波特率为 9600bps 表示每秒传送（ ）位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "9600"
+        },
+        {
+          "key": "B",
+          "text": "960"
+        },
+        {
+          "key": "C",
+          "text": "96"
+        },
+        {
+          "key": "D",
+          "text": "96000"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "stem": "MCS-51 单片机中，P0 口作为通用 I/O 口使用时，需要（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "外接上拉电阻"
+        },
+        {
+          "key": "B",
+          "text": "外接下拉电阻"
+        },
+        {
+          "key": "C",
+          "text": "直接使用"
+        },
+        {
+          "key": "D",
+          "text": "接晶振"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "stem": "STM32 的中断优先级中，数值越小表示（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "优先级越低"
+        },
+        {
+          "key": "B",
+          "text": "优先级越高"
+        },
+        {
+          "key": "C",
+          "text": "与优先级无关"
+        },
+        {
+          "key": "D",
+          "text": "中断源编号"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "stem": "STM32 定时器的计数器寄存器是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "PSC"
+        },
+        {
+          "key": "B",
+          "text": "ARR"
+        },
+        {
+          "key": "C",
+          "text": "CNT"
+        },
+        {
+          "key": "D",
+          "text": "CCR"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "stem": "下列不属于单片机特点的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "集成度高"
+        },
+        {
+          "key": "B",
+          "text": "体积小"
+        },
+        {
+          "key": "C",
+          "text": "可靠性高"
+        },
+        {
+          "key": "D",
+          "text": "功耗大"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "stem": "MCS-51 定时器/计数器工作于方式 1 时，是（ ）位计数器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "13"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "stem": "STM32 的 GPIO 浮空输入模式下，引脚电平（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "由外部电路决定"
+        },
+        {
+          "key": "B",
+          "text": "固定为高电平"
+        },
+        {
+          "key": "C",
+          "text": "固定为低电平"
+        },
+        {
+          "key": "D",
+          "text": "由内部上拉决定"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "stem": "STM32F103 中，属于高级定时器的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "TIM1"
+        },
+        {
+          "key": "B",
+          "text": "TIM2"
+        },
+        {
+          "key": "C",
+          "text": "TIM6"
+        },
+        {
+          "key": "D",
+          "text": "TIM7"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "stem": "使 MCS-51 单片机复位的控制引脚是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RST"
+        },
+        {
+          "key": "B",
+          "text": "ALE"
+        },
+        {
+          "key": "C",
+          "text": "PSEN"
+        },
+        {
+          "key": "D",
+          "text": "EA"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "stem": "MCS-51 单片机的晶振频率为 12MHz 时，一个机器周期为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "1μs"
+        },
+        {
+          "key": "B",
+          "text": "2μs"
+        },
+        {
+          "key": "C",
+          "text": "0.5μs"
+        },
+        {
+          "key": "D",
+          "text": "4μs"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "stem": "STM32 的 NVIC 中，抢占优先级相同的中断（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以互相打断"
+        },
+        {
+          "key": "B",
+          "text": "不能互相打断"
+        },
+        {
+          "key": "C",
+          "text": "优先级相同"
+        },
+        {
+          "key": "D",
+          "text": "无优先级"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "stem": "异步串行通信中，一帧数据的起始位是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高电平"
+        },
+        {
+          "key": "B",
+          "text": "低电平"
+        },
+        {
+          "key": "C",
+          "text": "任意电平"
+        },
+        {
+          "key": "D",
+          "text": "时钟信号"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "stem": "STM32F103 的 HSE 时钟通常为（ ）MHz。",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "stem": "下列通信方式中，属于同步通信的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "UART"
+        },
+        {
+          "key": "B",
+          "text": "SPI"
+        },
+        {
+          "key": "C",
+          "text": "RS-232"
+        },
+        {
+          "key": "D",
+          "text": "RS-485"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "stem": "STM32F103 中，属于基本定时器的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "TIM1"
+        },
+        {
+          "key": "B",
+          "text": "TIM2"
+        },
+        {
+          "key": "C",
+          "text": "TIM6"
+        },
+        {
+          "key": "D",
+          "text": "TIM8"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "stem": "MCS-51 单片机串行口发送完成标志是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RI"
+        },
+        {
+          "key": "B",
+          "text": "TI"
+        },
+        {
+          "key": "C",
+          "text": "TF0"
+        },
+        {
+          "key": "D",
+          "text": "IE0"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "stem": "嵌入式系统通常由硬件和（ ）两部分组成。",
+      "options": [
+        {
+          "key": "A",
+          "text": "软件"
+        },
+        {
+          "key": "B",
+          "text": "网络"
+        },
+        {
+          "key": "C",
+          "text": "数据库"
+        },
+        {
+          "key": "D",
+          "text": "显示器"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "stem": "下列芯片中，属于嵌入式微处理器（MPU）的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "80C51"
+        },
+        {
+          "key": "B",
+          "text": "STM32F103"
+        },
+        {
+          "key": "C",
+          "text": "Intel X86"
+        },
+        {
+          "key": "D",
+          "text": "AT89C51"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "stem": "STM32 的 GPIO 输入模式中，施密特触发器的作用是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "滤波整形"
+        },
+        {
+          "key": "B",
+          "text": "放大信号"
+        },
+        {
+          "key": "C",
+          "text": "分频"
+        },
+        {
+          "key": "D",
+          "text": "编码"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "stem": "MCS-51 单片机的地址总线、数据总线和控制总线合称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "三总线"
+        },
+        {
+          "key": "B",
+          "text": "三寄存器"
+        },
+        {
+          "key": "C",
+          "text": "三端口"
+        },
+        {
+          "key": "D",
+          "text": "三存储器"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "stem": "STM32 的定时器中，预分频器（PSC）的作用是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对时钟进行分频"
+        },
+        {
+          "key": "B",
+          "text": "对时钟进行倍频"
+        },
+        {
+          "key": "C",
+          "text": "计数"
+        },
+        {
+          "key": "D",
+          "text": "产生中断"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "stem": "MCS-51 单片机定时器 T1 的中断请求标志是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "TF0"
+        },
+        {
+          "key": "B",
+          "text": "TF1"
+        },
+        {
+          "key": "C",
+          "text": "TI"
+        },
+        {
+          "key": "D",
+          "text": "RI"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "stem": "STM32F103ZET6 单片机共有（ ）个引脚。",
+      "options": [
+        {
+          "key": "A",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "text": "64"
+        },
+        {
+          "key": "C",
+          "text": "100"
+        },
+        {
+          "key": "D",
+          "text": "144"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "stem": "RS-232C 接口采用（ ）逻辑电平。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正逻辑"
+        },
+        {
+          "key": "B",
+          "text": "负逻辑"
+        },
+        {
+          "key": "C",
+          "text": "TTL 逻辑"
+        },
+        {
+          "key": "D",
+          "text": "CMOS 逻辑"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "stem": "STM32 的 GPIO 复用功能是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "引脚由片上外设控制"
+        },
+        {
+          "key": "B",
+          "text": "引脚由软件控制"
+        },
+        {
+          "key": "C",
+          "text": "引脚悬空"
+        },
+        {
+          "key": "D",
+          "text": "引脚接电源"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "stem": "串行通信中的波特率是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "每秒传送的二进制位数"
+        },
+        {
+          "key": "B",
+          "text": "数据线的根数"
+        },
+        {
+          "key": "C",
+          "text": "字符的个数"
+        },
+        {
+          "key": "D",
+          "text": "时钟频率"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "stem": "MCS-51 单片机的程序存储器寻址空间是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "64KB"
+        },
+        {
+          "key": "B",
+          "text": "128B"
+        },
+        {
+          "key": "C",
+          "text": "4KB"
+        },
+        {
+          "key": "D",
+          "text": "256B"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "stem": "STM32F103 中，属于通用定时器的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "TIM1"
+        },
+        {
+          "key": "B",
+          "text": "TIM2"
+        },
+        {
+          "key": "C",
+          "text": "TIM6"
+        },
+        {
+          "key": "D",
+          "text": "TIM8"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q31",
+      "type": "single",
+      "stem": "在 MCS-51 中，用于设置定时器/计数器工作方式的寄存器是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "TMOD"
+        },
+        {
+          "key": "B",
+          "text": "SCON"
+        },
+        {
+          "key": "C",
+          "text": "IE"
+        },
+        {
+          "key": "D",
+          "text": "SBUF"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q32",
+      "type": "single",
+      "stem": "STM32 定时器的自动重装载寄存器是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "PSC"
+        },
+        {
+          "key": "B",
+          "text": "ARR"
+        },
+        {
+          "key": "C",
+          "text": "CNT"
+        },
+        {
+          "key": "D",
+          "text": "CCR"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q33",
+      "type": "single",
+      "stem": "下列不属于嵌入式系统应用领域的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "工业控制"
+        },
+        {
+          "key": "B",
+          "text": "消费电子"
+        },
+        {
+          "key": "C",
+          "text": "航空航天"
+        },
+        {
+          "key": "D",
+          "text": "大型服务器集群"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q34",
+      "type": "single",
+      "stem": "MCS-51 基本型单片机片内数据存储器（RAM）的容量是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "4KB"
+        },
+        {
+          "key": "B",
+          "text": "128B"
+        },
+        {
+          "key": "C",
+          "text": "64KB"
+        },
+        {
+          "key": "D",
+          "text": "16 位"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "stem": "MCS-51 单片机定时器/计数器工作于方式 2 时，是（ ）位自动重装计数器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "13"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q36",
+      "type": "single",
+      "stem": "STM32 的中断向量表中，每个中断向量占（ ）字节。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "8"
+        },
+        {
+          "key": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "stem": "STM32 的 GPIO 开漏输出模式若要正确输出高电平，必须（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "外接上拉电阻"
+        },
+        {
+          "key": "B",
+          "text": "外接下拉电阻"
+        },
+        {
+          "key": "C",
+          "text": "关闭施密特触发器"
+        },
+        {
+          "key": "D",
+          "text": "设置复用功能"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "stem": "STM32F103 的系统时钟最高可达（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "36MHz"
+        },
+        {
+          "key": "B",
+          "text": "48MHz"
+        },
+        {
+          "key": "C",
+          "text": "72MHz"
+        },
+        {
+          "key": "D",
+          "text": "100MHz"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "stem": "MCS-51 单片机定时器/计数器工作于方式 0 时，是（ ）位计数器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "13"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q40",
+      "type": "single",
+      "stem": "在 MCS-51 中，定时器 T0 的中断请求标志是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "IE0"
+        },
+        {
+          "key": "B",
+          "text": "TF0"
+        },
+        {
+          "key": "C",
+          "text": "TI"
+        },
+        {
+          "key": "D",
+          "text": "IT0"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "stem": "STM32 定时器产生更新事件时，计数器（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "停止计数"
+        },
+        {
+          "key": "B",
+          "text": "重新从 0 开始计数"
+        },
+        {
+          "key": "C",
+          "text": "保持当前值"
+        },
+        {
+          "key": "D",
+          "text": "减 1"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "stem": "MCS-51 单片机的 P1 口是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "准双向 I/O 口"
+        },
+        {
+          "key": "B",
+          "text": "开漏输出口"
+        },
+        {
+          "key": "C",
+          "text": "高阻输入口"
+        },
+        {
+          "key": "D",
+          "text": "专用输出口"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "stem": "STM32F103 中，USART1 挂载在（ ）总线上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "APB1"
+        },
+        {
+          "key": "B",
+          "text": "APB2"
+        },
+        {
+          "key": "C",
+          "text": "AHB"
+        },
+        {
+          "key": "D",
+          "text": "I2C"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "stem": "STM32 的 GPIO 输出速度有 2MHz、10MHz 和（ ）三种。",
+      "options": [
+        {
+          "key": "A",
+          "text": "20MHz"
+        },
+        {
+          "key": "B",
+          "text": "50MHz"
+        },
+        {
+          "key": "C",
+          "text": "100MHz"
+        },
+        {
+          "key": "D",
+          "text": "200MHz"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "stem": "STM32F103 的定时器中，TIM6 和 TIM7 属于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "基本定时器"
+        },
+        {
+          "key": "B",
+          "text": "通用定时器"
+        },
+        {
+          "key": "C",
+          "text": "高级定时器"
+        },
+        {
+          "key": "D",
+          "text": "看门狗定时器"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q46",
+      "type": "single",
+      "stem": "MCS-51 单片机串行口中，用于接收数据的引脚是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RxD(P3.0)"
+        },
+        {
+          "key": "B",
+          "text": "TxD(P3.1)"
+        },
+        {
+          "key": "C",
+          "text": "P3.2"
+        },
+        {
+          "key": "D",
+          "text": "P3.3"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "stem": "STM32F103 的 USART2 挂载在（ ）总线上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "APB1"
+        },
+        {
+          "key": "B",
+          "text": "APB2"
+        },
+        {
+          "key": "C",
+          "text": "AHB"
+        },
+        {
+          "key": "D",
+          "text": "I2C"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q48",
+      "type": "single",
+      "stem": "嵌入式系统的定义强调以（ ）为中心。",
+      "options": [
+        {
+          "key": "A",
+          "text": "应用"
+        },
+        {
+          "key": "B",
+          "text": "处理器"
+        },
+        {
+          "key": "C",
+          "text": "操作系统"
+        },
+        {
+          "key": "D",
+          "text": "网络"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q49",
+      "type": "single",
+      "stem": "单片机中用来进行算术运算和逻辑运算的部件是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ROM"
+        },
+        {
+          "key": "B",
+          "text": "ALU"
+        },
+        {
+          "key": "C",
+          "text": "I/O 口"
+        },
+        {
+          "key": "D",
+          "text": "定时器"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "stem": "STM32 的 DMA1 控制器有（ ）个通道。",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "text": "8"
+        },
+        {
+          "key": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q51",
+      "type": "single",
+      "stem": "MCS-51 单片机中，程序计数器 PC 的位数是（ ）位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q52",
+      "type": "single",
+      "stem": "MCS-51 单片机复位后，P0~P3 口的状态是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高电平"
+        },
+        {
+          "key": "B",
+          "text": "低电平"
+        },
+        {
+          "key": "C",
+          "text": "高阻态"
+        },
+        {
+          "key": "D",
+          "text": "不确定"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q53",
+      "type": "single",
+      "stem": "MCS-51 单片机的堆栈指针 SP 复位后的初值为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "00H"
+        },
+        {
+          "key": "B",
+          "text": "07H"
+        },
+        {
+          "key": "C",
+          "text": "08H"
+        },
+        {
+          "key": "D",
+          "text": "FFH"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q54",
+      "type": "single",
+      "stem": "MCS-51 单片机中，位寻址区的地址范围是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "00H~1FH"
+        },
+        {
+          "key": "B",
+          "text": "20H~2FH"
+        },
+        {
+          "key": "C",
+          "text": "30H~7FH"
+        },
+        {
+          "key": "D",
+          "text": "80H~FFH"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q55",
+      "type": "single",
+      "stem": "MCS-51 单片机的 EA 引脚为低电平时，CPU 执行（ ）中的程序。",
+      "options": [
+        {
+          "key": "A",
+          "text": "片内 ROM"
+        },
+        {
+          "key": "B",
+          "text": "片外 ROM"
+        },
+        {
+          "key": "C",
+          "text": "片内 RAM"
+        },
+        {
+          "key": "D",
+          "text": "片外 RAM"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q56",
+      "type": "single",
+      "stem": "MCS-51 单片机定时器/计数器工作于方式 3 时，定时器 T0 被拆分为两个（ ）位计数器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "13"
+        },
+        {
+          "key": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q57",
+      "type": "single",
+      "stem": "STM32 的 GPIO 输入模式中，上拉输入模式下引脚默认电平为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高电平"
+        },
+        {
+          "key": "B",
+          "text": "低电平"
+        },
+        {
+          "key": "C",
+          "text": "浮空"
+        },
+        {
+          "key": "D",
+          "text": "不确定"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q58",
+      "type": "single",
+      "stem": "STM32F103 的 AHB 总线最高频率为（ ）MHz。",
+      "options": [
+        {
+          "key": "A",
+          "text": "36"
+        },
+        {
+          "key": "B",
+          "text": "48"
+        },
+        {
+          "key": "C",
+          "text": "72"
+        },
+        {
+          "key": "D",
+          "text": "100"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q59",
+      "type": "single",
+      "stem": "STM32 的 NVIC 中，中断优先级分组为 4 位抢占优先级和 0 位响应优先级时，抢占优先级有（ ）级。",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "32"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q60",
+      "type": "single",
+      "stem": "STM32 定时器中，输入捕获功能主要用于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "测量脉冲宽度或频率"
+        },
+        {
+          "key": "B",
+          "text": "产生 PWM 波"
+        },
+        {
+          "key": "C",
+          "text": "计数"
+        },
+        {
+          "key": "D",
+          "text": "分频"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q61",
+      "type": "single",
+      "stem": "STM32 定时器中，输出比较功能主要用于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "测量脉冲宽度"
+        },
+        {
+          "key": "B",
+          "text": "产生 PWM 波"
+        },
+        {
+          "key": "C",
+          "text": "计数"
+        },
+        {
+          "key": "D",
+          "text": "分频"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q62",
+      "type": "single",
+      "stem": "MCS-51 单片机串行口方式 1 的波特率由（ ）决定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "定时器 T0 溢出率"
+        },
+        {
+          "key": "B",
+          "text": "定时器 T1 溢出率"
+        },
+        {
+          "key": "C",
+          "text": "系统时钟"
+        },
+        {
+          "key": "D",
+          "text": "外部时钟"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q63",
+      "type": "single",
+      "stem": "MCS-51 单片机中，中断优先级控制寄存器是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "IE"
+        },
+        {
+          "key": "B",
+          "text": "IP"
+        },
+        {
+          "key": "C",
+          "text": "TMOD"
+        },
+        {
+          "key": "D",
+          "text": "SCON"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q64",
+      "type": "single",
+      "stem": "STM32 的 DMA 传输过程中，不需要 CPU 参与的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据传输"
+        },
+        {
+          "key": "B",
+          "text": "中断响应"
+        },
+        {
+          "key": "C",
+          "text": "时钟配置"
+        },
+        {
+          "key": "D",
+          "text": "引脚初始化"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q65",
+      "type": "single",
+      "stem": "STM32F103 的 GPIO 寄存器中，用于设置引脚输出速度的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CRL/CRH"
+        },
+        {
+          "key": "B",
+          "text": "ODR"
+        },
+        {
+          "key": "C",
+          "text": "IDR"
+        },
+        {
+          "key": "D",
+          "text": "BSRR"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q66",
+      "type": "single",
+      "stem": "STM32F103 的 GPIO 寄存器中，用于读取引脚输入电平的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CRL/CRH"
+        },
+        {
+          "key": "B",
+          "text": "ODR"
+        },
+        {
+          "key": "C",
+          "text": "IDR"
+        },
+        {
+          "key": "D",
+          "text": "BSRR"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q67",
+      "type": "single",
+      "stem": "STM32F103 的 GPIO 寄存器中，用于设置引脚输出电平的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CRL/CRH"
+        },
+        {
+          "key": "B",
+          "text": "ODR"
+        },
+        {
+          "key": "C",
+          "text": "IDR"
+        },
+        {
+          "key": "D",
+          "text": "BSRR"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "stem": "嵌入式系统中，看门狗定时器的作用是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "产生 PWM 波"
+        },
+        {
+          "key": "B",
+          "text": "防止程序跑飞"
+        },
+        {
+          "key": "C",
+          "text": "测量频率"
+        },
+        {
+          "key": "D",
+          "text": "分频时钟"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q69",
+      "type": "single",
+      "stem": "STM32F103 的独立看门狗（IWDG）时钟源是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "HSE"
+        },
+        {
+          "key": "B",
+          "text": "HSI"
+        },
+        {
+          "key": "C",
+          "text": "LSI"
+        },
+        {
+          "key": "D",
+          "text": "LSE"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q70",
+      "type": "single",
+      "stem": "STM32F103 的窗口看门狗（WWDG）时钟源是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "HSE"
+        },
+        {
+          "key": "B",
+          "text": "HSI"
+        },
+        {
+          "key": "C",
+          "text": "LSI"
+        },
+        {
+          "key": "D",
+          "text": "PCLK1"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q71",
+      "type": "single",
+      "stem": "MCS-51 单片机中，定时器 T0 和 T1 的计数脉冲来源是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "内部系统时钟"
+        },
+        {
+          "key": "B",
+          "text": "外部引脚"
+        },
+        {
+          "key": "C",
+          "text": "串行口"
+        },
+        {
+          "key": "D",
+          "text": "DMA"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q72",
+      "type": "single",
+      "stem": "MCS-51 单片机中，定时器/计数器作为计数器使用时，计数脉冲来自（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "内部系统时钟"
+        },
+        {
+          "key": "B",
+          "text": "外部引脚 T0/T1"
+        },
+        {
+          "key": "C",
+          "text": "串行口"
+        },
+        {
+          "key": "D",
+          "text": "DMA"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q73",
+      "type": "single",
+      "stem": "STM32F103 的定时器中，TIM2 的计数位数是（ ）位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "32"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q74",
+      "type": "single",
+      "stem": "STM32F103 的定时器中，TIM1 的计数位数是（ ）位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "32"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q75",
+      "type": "single",
+      "stem": "STM32 定时器的预分频器 PSC 是（ ）位寄存器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "32"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q76",
+      "type": "single",
+      "stem": "STM32 定时器的自动重装载寄存器 ARR 是（ ）位寄存器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "16"
+        },
+        {
+          "key": "C",
+          "text": "32"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q77",
+      "type": "single",
+      "stem": "STM32F103 中，定时器 TIM2 挂载在（ ）总线上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "APB1"
+        },
+        {
+          "key": "B",
+          "text": "APB2"
+        },
+        {
+          "key": "C",
+          "text": "AHB"
+        },
+        {
+          "key": "D",
+          "text": "I2C"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q78",
+      "type": "single",
+      "stem": "STM32F103 中，定时器 TIM1 挂载在（ ）总线上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "APB1"
+        },
+        {
+          "key": "B",
+          "text": "APB2"
+        },
+        {
+          "key": "C",
+          "text": "AHB"
+        },
+        {
+          "key": "D",
+          "text": "I2C"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q79",
+      "type": "single",
+      "stem": "MCS-51 单片机中，定时器/计数器工作于方式 1 时，若晶振为 12MHz，最大定时时间为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "65.536ms"
+        },
+        {
+          "key": "B",
+          "text": "32.768ms"
+        },
+        {
+          "key": "C",
+          "text": "1ms"
+        },
+        {
+          "key": "D",
+          "text": "10ms"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q80",
+      "type": "single",
+      "stem": "STM32F103 的定时器中，产生更新事件后，若使能了更新中断，则（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "不产生中断"
+        },
+        {
+          "key": "B",
+          "text": "产生中断请求"
+        },
+        {
+          "key": "C",
+          "text": "计数器停止"
+        },
+        {
+          "key": "D",
+          "text": "预分频器复位"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q81",
+      "type": "judge",
+      "stem": "MCS-51 单片机的 P1 口是准双向 I/O 口。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q82",
+      "type": "judge",
+      "stem": "MCS-51 单片机的串行口是全双工的，可以同时收发数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q83",
+      "type": "judge",
+      "stem": "STM32F103 的定时器计数模式只有向上计数一种。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q84",
+      "type": "judge",
+      "stem": "单片机只能用于工业控制领域。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q85",
+      "type": "judge",
+      "stem": "STM32 的推挽输出模式由两个 MOS 管互补导通构成。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q86",
+      "type": "judge",
+      "stem": "STM32 的 GPIO 开漏输出模式下，输出低电平时下管导通。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q87",
+      "type": "judge",
+      "stem": "RS-485 采用差分信号传输，抗干扰能力比 RS-232 强。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q88",
+      "type": "judge",
+      "stem": "单片机的特点是集成度高、体积小，但可靠性较差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q89",
+      "type": "judge",
+      "stem": "STM32 定时器的预分频器 PSC 的值越大，计数频率越低。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q90",
+      "type": "judge",
+      "stem": "MCS-51 单片机的程序存储器和数据存储器统一编址。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q91",
+      "type": "judge",
+      "stem": "轮询（查询）方式通信时，CPU 需要不断查询状态标志，效率较低。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q92",
+      "type": "judge",
+      "stem": "嵌入式系统一定是实时系统。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q93",
+      "type": "judge",
+      "stem": "STM32F103 的 USART1 和 USART2 都挂载在 APB2 总线上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q94",
+      "type": "judge",
+      "stem": "RS-232C 接口采用正逻辑电平。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q95",
+      "type": "judge",
+      "stem": "MCS-51 单片机的中断优先级默认由中断源编号决定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q96",
+      "type": "judge",
+      "stem": "STM32 的 GPIO 输入模式下，施密特触发器始终开启。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q97",
+      "type": "judge",
+      "stem": "STM32F103 中，HSE 时钟经 PLL 倍频后可得到 72MHz 的系统时钟。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q98",
+      "type": "judge",
+      "stem": "UART 通信中，波特率越高，数据传输速率越快。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q99",
+      "type": "judge",
+      "stem": "MCS-51 单片机的定时器 T0 和 T1 都是 16 位计数器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q100",
+      "type": "judge",
+      "stem": "STM32F103 的定时器都是 32 位的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q101",
+      "type": "judge",
+      "stem": "STM32 的 NVIC 中，响应优先级高的中断可以打断响应优先级低的中断。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q102",
+      "type": "judge",
+      "stem": "单片机中 ROM 用于存放程序，RAM 用于存放数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q103",
+      "type": "judge",
+      "stem": "汇编语言是用助记符表示机器指令的程序设计语言。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q104",
+      "type": "judge",
+      "stem": "STM32F103 的定时器 TIM2 是 16 位定时器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q105",
+      "type": "judge",
+      "stem": "STM32 的 GPIO 输出速度设置越高，功耗越大。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q106",
+      "type": "judge",
+      "stem": "MCS-51 单片机复位后，程序从程序存储器的 0000H 地址开始执行。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q107",
+      "type": "judge",
+      "stem": "STM32 的 DMA 可以在不占用 CPU 的情况下完成数据传输。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q108",
+      "type": "judge",
+      "stem": "MCS-51 单片机串行口方式 0 是同步移位寄存器方式。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q109",
+      "type": "judge",
+      "stem": "STM32 的 NVIC 中，抢占优先级高的中断可以打断抢占优先级低的中断。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q110",
+      "type": "judge",
+      "stem": "STM32 定时器的自动重装载寄存器 ARR 的值越大，定时周期越长。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q111",
+      "type": "judge",
+      "stem": "MCS-51 单片机的 P0 口内部没有上拉电阻，作为输出口使用时必须外接上拉电阻。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q112",
+      "type": "judge",
+      "stem": "MCS-51 单片机复位后，堆栈指针 SP 的值为 07H。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q113",
+      "type": "judge",
+      "stem": "MCS-51 单片机中，定时器 T0 和 T1 都可以工作在方式 3。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q114",
+      "type": "judge",
+      "stem": "MCS-51 单片机的中断源共有 5 个。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q115",
+      "type": "judge",
+      "stem": "STM32 的 GPIO 输入模式下，上下拉电阻可以通过软件配置。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q116",
+      "type": "judge",
+      "stem": "STM32F103 的 USART1 支持 DMA 传输。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q117",
+      "type": "judge",
+      "stem": "STM32 的 NVIC 中断优先级分组可以配置为 0~4 共 5 种。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q118",
+      "type": "judge",
+      "stem": "STM32 定时器的计数器 CNT 在向上计数模式下从 0 计到 ARR 后产生溢出。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q119",
+      "type": "judge",
+      "stem": "STM32F103 的独立看门狗（IWDG）一旦启动，只能通过复位来关闭。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q120",
+      "type": "judge",
+      "stem": "MCS-51 单片机的串行口控制寄存器是 SCON。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    }
+  ],
+  "questionCount": 120,
+  "singleCount": 80,
+  "multipleCount": 0,
+  "judgeCount": 40,
+  "fillCount": 0,
+  "shortCount": 0
+}
