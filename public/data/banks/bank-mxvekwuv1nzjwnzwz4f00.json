@@ -8,7 +8,7 @@
   "source": "z-单片机.pdf",
   "file": "bank-mxvekwuv1nzjwnzwz4f00.json",
   "createdAt": "2026-12-20T05:29:01.587Z",
-  "updatedAt": "2026-12-20T05:31:00.449Z",
+  "updatedAt": "2026-12-20T08:25:45.198Z",
   "judgeMode": "immediate",
   "questions": [
     {
@@ -3050,12 +3050,177 @@
       "knowledge": "",
       "scored": true,
       "confidence": "high"
+    },
+    {
+      "id": "q121",
+      "type": "fill",
+      "stem": "MCS-51 单片机的地址总线宽度为（）位，数据总线宽度为（）位。",
+      "options": [],
+      "answer": "16 8",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q122",
+      "type": "fill",
+      "stem": "MCS-51 基本型单片机片内有（）KB的程序存储器（ROM）和（）B的数据存储器（RAM）。",
+      "options": [],
+      "answer": "4 128",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q123",
+      "type": "fill",
+      "stem": "STM32F103 的系统时钟最高可达（）MHz。",
+      "options": [],
+      "answer": "72",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q124",
+      "type": "fill",
+      "stem": "MCS-51 单片机复位引脚RST为高电平时，单片机处于（）状态。",
+      "options": [],
+      "answer": "复位",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q125",
+      "type": "fill",
+      "stem": "STM32 定时器的自动重装载寄存器的缩写为（），计数器寄存器的缩写为（）。",
+      "options": [],
+      "answer": "ARR CNT",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q126",
+      "type": "fill",
+      "stem": "STM32 定时器中，预分频器的缩写为（）。",
+      "options": [],
+      "answer": "PSC",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q127",
+      "type": "fill",
+      "stem": "MCS-51 单片机定时器/计数器的工作方式寄存器是（）。",
+      "options": [],
+      "answer": "TMOD",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q128",
+      "type": "fill",
+      "stem": "STM32 的 GPIO 输出速度有2MHz、10MHz和（）三种。",
+      "options": [],
+      "answer": "50MHz",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q129",
+      "type": "fill",
+      "stem": "MCS-51 单片机的中断请求标志寄存器中，定时器T0的溢出标志位是（）。",
+      "options": [],
+      "answer": "TF0",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q130",
+      "type": "fill",
+      "stem": "STM32F103 中，USART1 挂载在（）总线上。",
+      "options": [],
+      "answer": "APB2",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q131",
+      "type": "fill",
+      "stem": "MCS-51 单片机复位后，程序计数器PC的值为（）。",
+      "options": [],
+      "answer": "0000H",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q132",
+      "type": "fill",
+      "stem": "MCS-51 单片机中，堆栈指针SP复位后的初值为（）。",
+      "options": [],
+      "answer": "07H",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q133",
+      "type": "fill",
+      "stem": "STM32F103 的独立看门狗时钟源是（）。",
+      "options": [],
+      "answer": "LSI",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q134",
+      "type": "fill",
+      "stem": "STM32 定时器中，输入捕获功能主要用于测量脉冲的（）或（）。",
+      "options": [],
+      "answer": "宽度 频率",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q135",
+      "type": "fill",
+      "stem": "STM32F103 的定时器TIM1 挂载在（）总线上，TIM2挂载在（）总线上。",
+      "options": [],
+      "answer": "APB2 APB1",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
     }
   ],
-  "questionCount": 120,
+  "questionCount": 135,
   "singleCount": 80,
   "multipleCount": 0,
   "judgeCount": 40,
-  "fillCount": 0,
+  "fillCount": 15,
   "shortCount": 0
 }
