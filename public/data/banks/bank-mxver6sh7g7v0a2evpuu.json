@@ -8,7 +8,7 @@
   "source": "z-计网.pdf",
   "file": "bank-mxver6sh7g7v0a2evpuu.json",
   "createdAt": "2026-12-20T05:34:15.489Z",
-  "updatedAt": "2026-12-20T05:37:41.280Z",
+  "updatedAt": "2026-12-21T10:05:04.674Z",
   "judgeMode": "immediate",
   "questions": [
     {
@@ -70,62 +70,6 @@
     {
       "id": "q3",
       "type": "single",
-      "stem": "收发两端之间的传输距离为 1000 km，信号在传输媒体上的传播速率为 2×10⁵ km/s，则信号的传播时延约为",
-      "options": [
-        {
-          "key": "A",
-          "text": "5 ms"
-        },
-        {
-          "key": "B",
-          "text": "50 ms"
-        },
-        {
-          "key": "C",
-          "text": "0.5 ms"
-        },
-        {
-          "key": "D",
-          "text": "500 ms"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q4",
-      "type": "single",
-      "stem": "从逻辑功能上看，互联网的核心部分主要由",
-      "options": [
-        {
-          "key": "A",
-          "text": "主机和终端"
-        },
-        {
-          "key": "B",
-          "text": "路由器和通信线路"
-        },
-        {
-          "key": "C",
-          "text": "服务器和客户机"
-        },
-        {
-          "key": "D",
-          "text": "交换机和网卡"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q5",
-      "type": "single",
       "stem": "在 OSI 参考模型中，为网络用户提供端到端可靠数据传输服务的是",
       "options": [
         {
@@ -152,63 +96,7 @@
       "confidence": "high"
     },
     {
-      "id": "q6",
-      "type": "single",
-      "stem": "某链路带宽为 1 Mb/s，发送 1000 字节的数据，其发送时延约为",
-      "options": [
-        {
-          "key": "A",
-          "text": "8 ms"
-        },
-        {
-          "key": "B",
-          "text": "1 ms"
-        },
-        {
-          "key": "C",
-          "text": "80 ms"
-        },
-        {
-          "key": "D",
-          "text": "0.8 ms"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q7",
-      "type": "single",
-      "stem": "按覆盖的地理范围划分，计算机网络可分为局域网、城域网和",
-      "options": [
-        {
-          "key": "A",
-          "text": "广域网"
-        },
-        {
-          "key": "B",
-          "text": "互联网"
-        },
-        {
-          "key": "C",
-          "text": "物联网"
-        },
-        {
-          "key": "D",
-          "text": "个人局域网"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q8",
+      "id": "q4",
       "type": "single",
       "stem": "与报文交换相比，分组交换的主要优点是",
       "options": [
@@ -236,63 +124,7 @@
       "confidence": "high"
     },
     {
-      "id": "q9",
-      "type": "single",
-      "stem": "关于计算机网络的定义，下列说法正确的是",
-      "options": [
-        {
-          "key": "A",
-          "text": "仅仅是能互相通信的计算机集合"
-        },
-        {
-          "key": "B",
-          "text": "按协议互连的自治计算机集合，实现数据通信与资源共享"
-        },
-        {
-          "key": "C",
-          "text": "必须运行同一操作系统"
-        },
-        {
-          "key": "D",
-          "text": "只能通过光纤互连"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q10",
-      "type": "single",
-      "stem": "按网络的使用者划分，计算机网络可分为",
-      "options": [
-        {
-          "key": "A",
-          "text": "公用网和专用网"
-        },
-        {
-          "key": "B",
-          "text": "局域网和广域网"
-        },
-        {
-          "key": "C",
-          "text": "有线网和无线网"
-        },
-        {
-          "key": "D",
-          "text": "星形网和环形网"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q11",
+      "id": "q5",
       "type": "single",
       "stem": "设信道带宽为 4000 Hz，信噪比为 30 dB，则该信道的最大信息传输速率约为",
       "options": [
@@ -320,119 +152,7 @@
       "confidence": "high"
     },
     {
-      "id": "q12",
-      "type": "single",
-      "stem": "下列传输介质中，属于导引型传输媒体的是",
-      "options": [
-        {
-          "key": "A",
-          "text": "微波"
-        },
-        {
-          "key": "B",
-          "text": "光纤"
-        },
-        {
-          "key": "C",
-          "text": "卫星通信"
-        },
-        {
-          "key": "D",
-          "text": "无线电波"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q13",
-      "type": "single",
-      "stem": "物理层规定接口接线器的形状、尺寸和引脚数目，这属于接口的",
-      "options": [
-        {
-          "key": "A",
-          "text": "机械特性"
-        },
-        {
-          "key": "B",
-          "text": "电气特性"
-        },
-        {
-          "key": "C",
-          "text": "功能特性"
-        },
-        {
-          "key": "D",
-          "text": "过程特性"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q14",
-      "type": "single",
-      "stem": "下列传输介质中，属于非导引型传输媒体的是",
-      "options": [
-        {
-          "key": "A",
-          "text": "双绞线"
-        },
-        {
-          "key": "B",
-          "text": "同轴电缆"
-        },
-        {
-          "key": "C",
-          "text": "光纤"
-        },
-        {
-          "key": "D",
-          "text": "微波"
-        }
-      ],
-      "answer": "D",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q15",
-      "type": "single",
-      "stem": "在理想低通信道中，带宽为 3000 Hz，采用 4 进制基带信号，则最大数据率为",
-      "options": [
-        {
-          "key": "A",
-          "text": "6 kb/s"
-        },
-        {
-          "key": "B",
-          "text": "12 kb/s"
-        },
-        {
-          "key": "C",
-          "text": "24 kb/s"
-        },
-        {
-          "key": "D",
-          "text": "48 kb/s"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q16",
+      "id": "q6",
       "type": "single",
       "stem": "以太网采用的 CSMA/CD 协议，其英文含义是",
       "options": [
@@ -460,91 +180,7 @@
       "confidence": "high"
     },
     {
-      "id": "q17",
-      "type": "single",
-      "stem": "CRC 校验中，若生成多项式为 4 次多项式，则产生的冗余码位数是",
-      "options": [
-        {
-          "key": "A",
-          "text": "3 位"
-        },
-        {
-          "key": "B",
-          "text": "4 位"
-        },
-        {
-          "key": "C",
-          "text": "5 位"
-        },
-        {
-          "key": "D",
-          "text": "8 位"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q18",
-      "type": "single",
-      "stem": "PPP 协议为实现透明传输，在同步传输链路中采用的方法是",
-      "options": [
-        {
-          "key": "A",
-          "text": "字符填充"
-        },
-        {
-          "key": "B",
-          "text": "零比特填充"
-        },
-        {
-          "key": "C",
-          "text": "曼彻斯特编码"
-        },
-        {
-          "key": "D",
-          "text": "CRC 校验"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q19",
-      "type": "single",
-      "stem": "数据链路层中，在一段数据的前后分别添加首部和尾部，这个过程称为",
-      "options": [
-        {
-          "key": "A",
-          "text": "封装成帧"
-        },
-        {
-          "key": "B",
-          "text": "差错检测"
-        },
-        {
-          "key": "C",
-          "text": "路由选择"
-        },
-        {
-          "key": "D",
-          "text": "拥塞控制"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q20",
+      "id": "q7",
       "type": "single",
       "stem": "数据链路层需要解决的三个基本问题是",
       "options": [
@@ -572,147 +208,7 @@
       "confidence": "high"
     },
     {
-      "id": "q21",
-      "type": "single",
-      "stem": "以太网 MAC 地址的前 3 个字节通常表示",
-      "options": [
-        {
-          "key": "A",
-          "text": "厂商代码 OUI"
-        },
-        {
-          "key": "B",
-          "text": "网卡序列号"
-        },
-        {
-          "key": "C",
-          "text": "IP 地址"
-        },
-        {
-          "key": "D",
-          "text": "校验码"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q22",
-      "type": "single",
-      "stem": "以太网的 MAC 地址长度通常为",
-      "options": [
-        {
-          "key": "A",
-          "text": "16 位"
-        },
-        {
-          "key": "B",
-          "text": "32 位"
-        },
-        {
-          "key": "C",
-          "text": "48 位"
-        },
-        {
-          "key": "D",
-          "text": "64 位"
-        }
-      ],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q23",
-      "type": "single",
-      "stem": "PPP 协议在异步传输链路中实现透明传输采用",
-      "options": [
-        {
-          "key": "A",
-          "text": "零比特填充"
-        },
-        {
-          "key": "B",
-          "text": "字符填充"
-        },
-        {
-          "key": "C",
-          "text": "CRC 校验"
-        },
-        {
-          "key": "D",
-          "text": "曼彻斯特编码"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q24",
-      "type": "single",
-      "stem": "VLAN 技术的主要作用是",
-      "options": [
-        {
-          "key": "A",
-          "text": "提高物理层传输速率"
-        },
-        {
-          "key": "B",
-          "text": "隔离广播域，增强网络安全性与管理灵活性"
-        },
-        {
-          "key": "C",
-          "text": "替代路由器实现跨网段通信"
-        },
-        {
-          "key": "D",
-          "text": "减少 MAC 地址表大小"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q25",
-      "type": "single",
-      "stem": "CSMA/CD 中，站点发送数据前先监听信道，这一步骤称为（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "载波监听"
-        },
-        {
-          "key": "B",
-          "text": "碰撞检测"
-        },
-        {
-          "key": "C",
-          "text": "指数退避"
-        },
-        {
-          "key": "D",
-          "text": "冲突重发"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q26",
+      "id": "q8",
       "type": "single",
       "stem": "将 C 类地址块 192.168.10.0/24 划分为 4 个等长的子网，则每个子网应使用的子网掩码是（ ）。",
       "options": [
@@ -740,7 +236,7 @@
       "confidence": "high"
     },
     {
-      "id": "q27",
+      "id": "q9",
       "type": "single",
       "stem": "某 C 类网络 202.10.1.0/24 需划分为 2 个子网，且每个子网至少容纳 100 台主机，合适的子网掩码是（ ）。",
       "options": [
@@ -768,91 +264,7 @@
       "confidence": "high"
     },
     {
-      "id": "q28",
-      "type": "single",
-      "stem": "ARP 协议的作用是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "将域名解析为 IP 地址"
-        },
-        {
-          "key": "B",
-          "text": "将 IP 地址解析为 MAC 地址"
-        },
-        {
-          "key": "C",
-          "text": "将 MAC 地址解析为 IP 地址"
-        },
-        {
-          "key": "D",
-          "text": "动态分配 IP 地址"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q29",
-      "type": "single",
-      "stem": "路由器转发 IP 数据报时，若路由表中没有匹配的目的网络项，通常的做法是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "丢弃数据报"
-        },
-        {
-          "key": "B",
-          "text": "广播转发"
-        },
-        {
-          "key": "C",
-          "text": "交给默认路由处理"
-        },
-        {
-          "key": "D",
-          "text": "缓存等待"
-        }
-      ],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q30",
-      "type": "single",
-      "stem": "IP 地址 202.119.48.1 属于（ ）类地址。",
-      "options": [
-        {
-          "key": "A",
-          "text": "A 类"
-        },
-        {
-          "key": "B",
-          "text": "B 类"
-        },
-        {
-          "key": "C",
-          "text": "C 类"
-        },
-        {
-          "key": "D",
-          "text": "D 类"
-        }
-      ],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q31",
+      "id": "q10",
       "type": "single",
       "stem": "路由器转发 IP 数据报时，查找路由表所依据的地址是（ ）。",
       "options": [
@@ -880,91 +292,7 @@
       "confidence": "high"
     },
     {
-      "id": "q32",
-      "type": "single",
-      "stem": "NAT 技术的主要作用是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "实现私有地址与公有地址的转换"
-        },
-        {
-          "key": "B",
-          "text": "对数据进行加密"
-        },
-        {
-          "key": "C",
-          "text": "分配域名"
-        },
-        {
-          "key": "D",
-          "text": "增加链路带宽"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q33",
-      "type": "single",
-      "stem": "下列 IP 地址中，属于私有地址的是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "8.8.8.8"
-        },
-        {
-          "key": "B",
-          "text": "172.16.0.1"
-        },
-        {
-          "key": "C",
-          "text": "202.119.48.1"
-        },
-        {
-          "key": "D",
-          "text": "224.0.0.1"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q34",
-      "type": "single",
-      "stem": "ARP 缓存表的作用是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "保存域名与 IP 地址的映射"
-        },
-        {
-          "key": "B",
-          "text": "保存 IP 地址与 MAC 地址的映射"
-        },
-        {
-          "key": "C",
-          "text": "保存路由表"
-        },
-        {
-          "key": "D",
-          "text": "保存端口号"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q35",
+      "id": "q11",
       "type": "single",
       "stem": "路由器收到 IP 数据报后，转发时依据的是（ ）。",
       "options": [
@@ -992,7 +320,7 @@
       "confidence": "high"
     },
     {
-      "id": "q36",
+      "id": "q12",
       "type": "single",
       "stem": "TCP 报文段首部中，用于实现流量控制的字段是（ ）。",
       "options": [
@@ -1020,91 +348,7 @@
       "confidence": "high"
     },
     {
-      "id": "q37",
-      "type": "single",
-      "stem": "TCP 快重传算法要求接收方在收到失序报文段时（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "立即发送重复确认"
-        },
-        {
-          "key": "B",
-          "text": "丢弃失序报文"
-        },
-        {
-          "key": "C",
-          "text": "等待超时重传"
-        },
-        {
-          "key": "D",
-          "text": "减小接收窗口"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q38",
-      "type": "single",
-      "stem": "下列关于 UDP 的叙述中，正确的是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "UDP 是面向连接的协议"
-        },
-        {
-          "key": "B",
-          "text": "UDP 首部长度为 8 字节"
-        },
-        {
-          "key": "C",
-          "text": "UDP 提供可靠传输"
-        },
-        {
-          "key": "D",
-          "text": "UDP 使用流量控制"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q39",
-      "type": "single",
-      "stem": "TCP 是面向连接的协议，这意味着通信双方在数据传输前必须（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "建立连接"
-        },
-        {
-          "key": "B",
-          "text": "申请 IP 地址"
-        },
-        {
-          "key": "C",
-          "text": "配置域名"
-        },
-        {
-          "key": "D",
-          "text": "协商带宽"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q40",
+      "id": "q13",
       "type": "single",
       "stem": "TCP 建立连接时采用的机制是（ ）。",
       "options": [
@@ -1132,119 +376,7 @@
       "confidence": "high"
     },
     {
-      "id": "q41",
-      "type": "single",
-      "stem": "TCP 三次握手中，第二次握手报文的首部标志位为（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "SYN"
-        },
-        {
-          "key": "B",
-          "text": "SYN+ACK"
-        },
-        {
-          "key": "C",
-          "text": "ACK"
-        },
-        {
-          "key": "D",
-          "text": "FIN"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q42",
-      "type": "single",
-      "stem": "TCP 拥塞控制中，慢开始阶段拥塞窗口 cwnd 的增长规律是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "线性增长"
-        },
-        {
-          "key": "B",
-          "text": "指数增长"
-        },
-        {
-          "key": "C",
-          "text": "恒定不变"
-        },
-        {
-          "key": "D",
-          "text": "按比例衰减"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q43",
-      "type": "single",
-      "stem": "TCP 首部中的确认号字段表示（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "本报文段数据的第一个字节序号"
-        },
-        {
-          "key": "B",
-          "text": "期望收到对方下一个报文段的第一个数据字节序号"
-        },
-        {
-          "key": "C",
-          "text": "接收窗口的大小"
-        },
-        {
-          "key": "D",
-          "text": "源端口号"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q44",
-      "type": "single",
-      "stem": "TCP 向应用层提供的服务是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "无连接、不可靠"
-        },
-        {
-          "key": "B",
-          "text": "面向连接、可靠的字节流"
-        },
-        {
-          "key": "C",
-          "text": "无连接、可靠"
-        },
-        {
-          "key": "D",
-          "text": "面向连接、保留报文"
-        }
-      ],
-      "answer": "B",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q45",
+      "id": "q14",
       "type": "single",
       "stem": "TCP 实现端到端流量控制所依据的是（ ）。",
       "options": [
@@ -1272,7 +404,7 @@
       "confidence": "high"
     },
     {
-      "id": "q46",
+      "id": "q15",
       "type": "single",
       "stem": "域名系统 DNS 的主要功能是（ ）。",
       "options": [
@@ -1300,119 +432,7 @@
       "confidence": "high"
     },
     {
-      "id": "q47",
-      "type": "single",
-      "stem": "HTTP 状态码 404 表示（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "请求成功"
-        },
-        {
-          "key": "B",
-          "text": "服务器内部错误"
-        },
-        {
-          "key": "C",
-          "text": "请求的资源不存在"
-        },
-        {
-          "key": "D",
-          "text": "重定向"
-        }
-      ],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q48",
-      "type": "single",
-      "stem": "FTP 默认使用的两个端口号是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "20 和 21"
-        },
-        {
-          "key": "B",
-          "text": "80 和 443"
-        },
-        {
-          "key": "C",
-          "text": "25 和 110"
-        },
-        {
-          "key": "D",
-          "text": "53 和 67"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q49",
-      "type": "single",
-      "stem": "在 WWW 中，URL 的含义是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "统一资源定位符"
-        },
-        {
-          "key": "B",
-          "text": "超文本传输协议"
-        },
-        {
-          "key": "C",
-          "text": "域名服务器"
-        },
-        {
-          "key": "D",
-          "text": "简单邮件传送协议"
-        }
-      ],
-      "answer": "A",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q50",
-      "type": "single",
-      "stem": "域名服务器中，保存所管辖区域的授权信息并负责解析本区域域名的是（ ）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "根域名服务器"
-        },
-        {
-          "key": "B",
-          "text": "顶级域名服务器"
-        },
-        {
-          "key": "C",
-          "text": "权限域名服务器"
-        },
-        {
-          "key": "D",
-          "text": "本地域名服务器"
-        }
-      ],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q51",
+      "id": "q16",
       "type": "fill",
       "stem": "计算机网络的性能指标中，单位时间内通过某个网络（或信道、接口）的实际数据量称为（ ）。",
       "options": [],
@@ -1423,18 +443,7 @@
       "confidence": "high"
     },
     {
-      "id": "q52",
-      "type": "fill",
-      "stem": "分组交换中，每个分组独立选择（ ）进行转发。",
-      "options": [],
-      "answer": "路由",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q53",
+      "id": "q17",
       "type": "fill",
       "stem": "OSI 参考模型共有（ ）层，而 TCP/IP 参考模型共有 4 层。",
       "options": [],
@@ -1445,51 +454,7 @@
       "confidence": "high"
     },
     {
-      "id": "q54",
-      "type": "fill",
-      "stem": "报文交换与分组交换都采用（ ）转发方式。",
-      "options": [],
-      "answer": "存储—转发",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q55",
-      "type": "fill",
-      "stem": "计算机网络中常见的三种数据交换方式是电路交换、报文交换和（ ）交换。",
-      "options": [],
-      "answer": "分组",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q56",
-      "type": "fill",
-      "stem": "计算机网络是一些相互连接的、以（ ）为目的的自治计算机系统集合。",
-      "options": [],
-      "answer": "数据通信与资源共享",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q57",
-      "type": "fill",
-      "stem": "TCP/IP 体系结构分为应用层、运输层、网际层和（ ）层四层。",
-      "options": [],
-      "answer": "网络接口",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q58",
+      "id": "q18",
       "type": "fill",
       "stem": "从逻辑功能上看，互联网可分为边缘部分和（ ）部分。",
       "options": [],
@@ -1500,40 +465,7 @@
       "confidence": "high"
     },
     {
-      "id": "q59",
-      "type": "fill",
-      "stem": "按覆盖的地理范围，计算机网络可分为局域网、城域网和（ ）。",
-      "options": [],
-      "answer": "广域网",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q60",
-      "type": "fill",
-      "stem": "信号的传播时延等于信道长度除以信号的（ ）速率。",
-      "options": [],
-      "answer": "传播",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q61",
-      "type": "fill",
-      "stem": "常见的信道复用技术有频分复用、时分复用、波分复用和（ ）复用。",
-      "options": [],
-      "answer": "码分",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q62",
+      "id": "q19",
       "type": "fill",
       "stem": "奈奎斯特定理指出，理想低通信道的最高码元传输速率为（ ）W（W 为信道带宽，单位 Baud）。",
       "options": [],
@@ -1544,7 +476,7 @@
       "confidence": "high"
     },
     {
-      "id": "q63",
+      "id": "q20",
       "type": "fill",
       "stem": "香农公式 C = W log₂(1+S/N) 中，S/N 表示（ ）。",
       "options": [],
@@ -1555,29 +487,7 @@
       "confidence": "high"
     },
     {
-      "id": "q64",
-      "type": "fill",
-      "stem": "通信双方在同一时刻只能有一方发送、另一方接收的通信方式称为（ ）通信。",
-      "options": [],
-      "answer": "半双工",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q65",
-      "type": "fill",
-      "stem": "物理层规定各条线路上出现的电压范围，这属于接口的（ ）特性。",
-      "options": [],
-      "answer": "电气",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q66",
+      "id": "q21",
       "type": "fill",
       "stem": "循环冗余校验 CRC 中，发送方用待发送数据除以生成多项式，得到的（ ）作为冗余码（FCS）附加在数据后面。",
       "options": [],
@@ -1588,18 +498,7 @@
       "confidence": "high"
     },
     {
-      "id": "q67",
-      "type": "fill",
-      "stem": "以太网交换机隔离的是（ ）域，而未划分 VLAN 时不能隔离广播域。",
-      "options": [],
-      "answer": "冲突",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q68",
+      "id": "q22",
       "type": "fill",
       "stem": "CSMA/CD 协议中，“CD”的含义是（ ）。",
       "options": [],
@@ -1610,40 +509,7 @@
       "confidence": "high"
     },
     {
-      "id": "q69",
-      "type": "fill",
-      "stem": "CSMA/CD 中，站点检测到冲突后执行（ ）算法，随机等待一段时间再重发。",
-      "options": [],
-      "answer": "二进制指数退避",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q70",
-      "type": "fill",
-      "stem": "以太网 MAC 帧中，目的地址和源地址之后的字段是（ ）字段，用于标识上层协议类型或帧的长度。",
-      "options": [],
-      "answer": "类型",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q71",
-      "type": "fill",
-      "stem": "CRC 校验中，接收方用收到的帧除以（ ），若余数为 0 则认为无差错。",
-      "options": [],
-      "answer": "生成多项式",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q72",
+      "id": "q23",
       "type": "fill",
       "stem": "以太网交换机的自学习功能是根据数据帧的（ ）MAC 地址建立交换表的。",
       "options": [],
@@ -1654,7 +520,7 @@
       "confidence": "high"
     },
     {
-      "id": "q73",
+      "id": "q24",
       "type": "fill",
       "stem": "循环冗余校验的英文缩写是（ ）。",
       "options": [],
@@ -1665,18 +531,7 @@
       "confidence": "high"
     },
     {
-      "id": "q74",
-      "type": "fill",
-      "stem": "PPP 协议在同步链路上采用（ ）填充实现透明传输。",
-      "options": [],
-      "answer": "零比特",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q75",
+      "id": "q25",
       "type": "fill",
       "stem": "数据链路层需要解决的三个基本问题是封装成帧、透明传输和（ ）。",
       "options": [],
@@ -1687,29 +542,7 @@
       "confidence": "high"
     },
     {
-      "id": "q76",
-      "type": "fill",
-      "stem": "IP 数据报首部中，用于限制数据报在网络中生存时间的字段是（ ）。",
-      "options": [],
-      "answer": "TTL",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q77",
-      "type": "fill",
-      "stem": "私有地址段 192.168.0.0～192.168.255.255 属于（ ）类私有地址。",
-      "options": [],
-      "answer": "C",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q78",
+      "id": "q26",
       "type": "fill",
       "stem": "IP 地址由网络号和（ ）号两部分组成。",
       "options": [],
@@ -1720,51 +553,7 @@
       "confidence": "high"
     },
     {
-      "id": "q79",
-      "type": "fill",
-      "stem": "ICMP 协议中，常用的网络连通性测试工具是（ ）。",
-      "options": [],
-      "answer": "Ping",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q80",
-      "type": "fill",
-      "stem": "IPv6 地址采用 128 位二进制数表示，是 IPv4 地址长度的（ ）倍。",
-      "options": [],
-      "answer": "4",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q81",
-      "type": "fill",
-      "stem": "IPv6 地址采用（ ）技术，可把连续的一段 0 压缩为双冒号“::”。",
-      "options": [],
-      "answer": "冒号十六进制",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q82",
-      "type": "fill",
-      "stem": "ICMP 报文分为差错报告报文和（ ）报文两大类。",
-      "options": [],
-      "answer": "询问",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q83",
+      "id": "q27",
       "type": "fill",
       "stem": "RIP 协议中，当跳数达到（ ）时表示目的网络不可达。",
       "options": [],
@@ -1775,18 +564,7 @@
       "confidence": "high"
     },
     {
-      "id": "q84",
-      "type": "fill",
-      "stem": "子网掩码中，二进制 1 对应 IP 地址的网络号和（ ）号部分。",
-      "options": [],
-      "answer": "子网",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q85",
+      "id": "q28",
       "type": "fill",
       "stem": "RIP 协议采用（ ）算法计算路由，并以跳数作为度量。",
       "options": [],
@@ -1797,73 +575,7 @@
       "confidence": "high"
     },
     {
-      "id": "q86",
-      "type": "fill",
-      "stem": "TCP 报文段首部中的（ ）字段用于标识本报文段所发送数据的第一个字节的序号。",
-      "options": [],
-      "answer": "序号",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q87",
-      "type": "fill",
-      "stem": "TCP 发送方使用（ ）机制，通过累计确认与重传实现可靠传输。",
-      "options": [],
-      "answer": "滑动窗口",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q88",
-      "type": "fill",
-      "stem": "运输层的两个主要协议是 TCP 和（ ）。",
-      "options": [],
-      "answer": "UDP",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q89",
-      "type": "fill",
-      "stem": "UDP 数据报首部的长度固定为（ ）字节。",
-      "options": [],
-      "answer": "8",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q90",
-      "type": "fill",
-      "stem": "TCP 拥塞控制的四种算法是慢开始、拥塞避免、快重传和（ ）。",
-      "options": [],
-      "answer": "快恢复",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q91",
-      "type": "fill",
-      "stem": "TCP 发送方收到三个重复确认时，会触发（ ）重传。",
-      "options": [],
-      "answer": "快",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q92",
+      "id": "q29",
       "type": "fill",
       "stem": "TCP 释放连接需要经过（ ）次挥手。",
       "options": [],
@@ -1874,51 +586,7 @@
       "confidence": "high"
     },
     {
-      "id": "q93",
-      "type": "fill",
-      "stem": "TCP 中，接收方通过首部的（ ）字段通知发送方还能发送多少数据。",
-      "options": [],
-      "answer": "接收窗口",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q94",
-      "type": "fill",
-      "stem": "停止—等待协议中，发送方每发送一个分组后必须收到（ ）才能发送下一个分组。",
-      "options": [],
-      "answer": "确认",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q95",
-      "type": "fill",
-      "stem": "TCP 是面向连接的、提供可靠交付的（ ）流协议。",
-      "options": [],
-      "answer": "字节",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q96",
-      "type": "fill",
-      "stem": "文件传送协议 FTP 使用两个连接传送文件，其中（ ）连接用于控制命令的传送，数据连接用于文件内容的传送。",
-      "options": [],
-      "answer": "控制",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q97",
+      "id": "q30",
       "type": "fill",
       "stem": "DNS 域名解析的两种基本方法是递归查询和（ ）查询。",
       "options": [],
@@ -1929,40 +597,7 @@
       "confidence": "high"
     },
     {
-      "id": "q98",
-      "type": "fill",
-      "stem": "动态主机配置协议的英文缩写是（ ）。",
-      "options": [],
-      "answer": "DHCP",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q99",
-      "type": "fill",
-      "stem": "电子邮件地址 user@example.com 中，example.com 表示（ ）。",
-      "options": [],
-      "answer": "邮件服务器的域名",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q100",
-      "type": "fill",
-      "stem": "HTTP 协议默认使用的端口号是（ ）。",
-      "options": [],
-      "answer": "80",
-      "analysis": "",
-      "knowledge": "",
-      "scored": true,
-      "confidence": "high"
-    },
-    {
-      "id": "q101",
+      "id": "q31",
       "type": "judge",
       "stem": "互联网按逻辑功能可划分为边缘部分和核心部分两大部分。",
       "options": [
@@ -1982,7 +617,7 @@
       "confidence": "high"
     },
     {
-      "id": "q102",
+      "id": "q32",
       "type": "judge",
       "stem": "当链路带宽足够大使得发送时延可忽略时，总时延主要由传播时延决定。",
       "options": [
@@ -2002,7 +637,7 @@
       "confidence": "high"
     },
     {
-      "id": "q103",
+      "id": "q33",
       "type": "judge",
       "stem": "电路交换在传送数据之前必须先建立一条端到端的物理连接。",
       "options": [
@@ -2022,7 +657,7 @@
       "confidence": "high"
     },
     {
-      "id": "q104",
+      "id": "q34",
       "type": "judge",
       "stem": "OSI 参考模型是七层结构，TCP/IP 是四层结构，五层体系结构是二者的折中。",
       "options": [
@@ -2042,7 +677,7 @@
       "confidence": "high"
     },
     {
-      "id": "q105",
+      "id": "q35",
       "type": "judge",
       "stem": "带宽原本指信号具有的频带宽度，在网络中常用来表示网络的通信线路传送数据的能力。",
       "options": [
@@ -2062,7 +697,7 @@
       "confidence": "high"
     },
     {
-      "id": "q106",
+      "id": "q36",
       "type": "judge",
       "stem": "局域网的覆盖范围通常比广域网更大。",
       "options": [
@@ -2082,7 +717,7 @@
       "confidence": "high"
     },
     {
-      "id": "q107",
+      "id": "q37",
       "type": "judge",
       "stem": "计算机网络是自治计算机系统的集合，其目的是实现数据通信与资源共享。",
       "options": [
@@ -2102,7 +737,7 @@
       "confidence": "high"
     },
     {
-      "id": "q108",
+      "id": "q38",
       "type": "judge",
       "stem": "协议是“水平的”，服务是“垂直的”，服务通过接口向上层提供。",
       "options": [
@@ -2122,7 +757,7 @@
       "confidence": "high"
     },
     {
-      "id": "q109",
+      "id": "q39",
       "type": "judge",
       "stem": "协议是控制对等实体之间通信的规则，是“水平的”；而服务是由下层向上层提供的，是“垂直的”。",
       "options": [
@@ -2142,7 +777,7 @@
       "confidence": "high"
     },
     {
-      "id": "q110",
+      "id": "q40",
       "type": "judge",
       "stem": "吞吐量指单位时间内通过某个网络（或信道、接口）的实际数据量。",
       "options": [
@@ -2162,7 +797,7 @@
       "confidence": "high"
     },
     {
-      "id": "q111",
+      "id": "q41",
       "type": "judge",
       "stem": "在相邻节点间可靠传送帧并进行差错检测是物理层的主要任务。",
       "options": [
@@ -2182,7 +817,7 @@
       "confidence": "high"
     },
     {
-      "id": "q112",
+      "id": "q42",
       "type": "judge",
       "stem": "香农定理给出了信道的极限信息传输速率，它与信道带宽和信噪比都有关。",
       "options": [
@@ -2202,7 +837,7 @@
       "confidence": "high"
     },
     {
-      "id": "q113",
+      "id": "q43",
       "type": "judge",
       "stem": "频分复用中，各路信号在不同的时隙内传送。",
       "options": [
@@ -2222,7 +857,7 @@
       "confidence": "high"
     },
     {
-      "id": "q114",
+      "id": "q44",
       "type": "judge",
       "stem": "频分复用的各路信号在时域上是分开的，在频域上是重叠的。",
       "options": [
@@ -2242,7 +877,7 @@
       "confidence": "high"
     },
     {
-      "id": "q115",
+      "id": "q45",
       "type": "judge",
       "stem": "香农公式表明，增大信噪比或带宽都可以提高信道的极限信息传输速率。",
       "options": [
@@ -2262,7 +897,7 @@
       "confidence": "high"
     },
     {
-      "id": "q116",
+      "id": "q46",
       "type": "judge",
       "stem": "VLAN 可以在逻辑上把同一物理局域网划分为多个不同的广播域。",
       "options": [
@@ -2282,7 +917,7 @@
       "confidence": "high"
     },
     {
-      "id": "q117",
+      "id": "q47",
       "type": "judge",
       "stem": "以太网 MAC 地址长 48 位，通常用 12 位十六进制数表示。",
       "options": [
@@ -2302,7 +937,7 @@
       "confidence": "high"
     },
     {
-      "id": "q118",
+      "id": "q48",
       "type": "judge",
       "stem": "CRC 只能检测出错误，但不能确定错误发生的确切位置，也不能自动纠正错误。",
       "options": [
@@ -2322,7 +957,7 @@
       "confidence": "high"
     },
     {
-      "id": "q119",
+      "id": "q49",
       "type": "judge",
       "stem": "以太网 MAC 地址的前 3 字节由 IEEE 分配给厂商，后 3 字节由厂商自行分配。",
       "options": [
@@ -2342,7 +977,7 @@
       "confidence": "high"
     },
     {
-      "id": "q120",
+      "id": "q50",
       "type": "judge",
       "stem": "使用 CSMA/CD 协议的以太网，站点检测到冲突后会继续把数据发送完。",
       "options": [
@@ -2362,7 +997,7 @@
       "confidence": "high"
     },
     {
-      "id": "q121",
+      "id": "q51",
       "type": "judge",
       "stem": "透明传输是指无论数据中出现怎样的比特组合，都能原样传输并被正确接收。",
       "options": [
@@ -2382,7 +1017,7 @@
       "confidence": "high"
     },
     {
-      "id": "q122",
+      "id": "q52",
       "type": "judge",
       "stem": "封装成帧就是在一段数据的前后添加首部和尾部，用于界定帧的边界。",
       "options": [
@@ -2402,7 +1037,7 @@
       "confidence": "high"
     },
     {
-      "id": "q123",
+      "id": "q53",
       "type": "judge",
       "stem": "VLAN 可以把一个物理局域网划分成多个逻辑上的广播域。",
       "options": [
@@ -2422,7 +1057,7 @@
       "confidence": "high"
     },
     {
-      "id": "q124",
+      "id": "q54",
       "type": "judge",
       "stem": "以太网交换机工作在 OSI 参考模型的网络层，能够隔离广播域但不能隔离冲突域。",
       "options": [
@@ -2442,7 +1077,7 @@
       "confidence": "high"
     },
     {
-      "id": "q125",
+      "id": "q55",
       "type": "judge",
       "stem": "以太网 MAC 帧中没有差错校验字段，差错检测由网络层完成。",
       "options": [
@@ -2462,7 +1097,7 @@
       "confidence": "high"
     },
     {
-      "id": "q126",
+      "id": "q56",
       "type": "judge",
       "stem": "OSPF 协议使用距离向量算法，而 RIP 使用链路状态算法。",
       "options": [
@@ -2482,7 +1117,7 @@
       "confidence": "high"
     },
     {
-      "id": "q127",
+      "id": "q57",
       "type": "judge",
       "stem": "IP 地址由网络号和主机号两部分组成，A 类地址的默认掩码为 255.0.0.0。",
       "options": [
@@ -2502,7 +1137,7 @@
       "confidence": "high"
     },
     {
-      "id": "q128",
+      "id": "q58",
       "type": "judge",
       "stem": "IP 数据报首部中的首部校验和只校验首部，不校验数据部分。",
       "options": [
@@ -2522,7 +1157,7 @@
       "confidence": "high"
     },
     {
-      "id": "q129",
+      "id": "q59",
       "type": "judge",
       "stem": "ARP 协议用于将域名解析为 IP 地址。",
       "options": [
@@ -2542,7 +1177,7 @@
       "confidence": "high"
     },
     {
-      "id": "q130",
+      "id": "q60",
       "type": "judge",
       "stem": "IP 数据报首部中的 TTL 字段每经过一个路由器减 1，减到 0 时数据报被丢弃。",
       "options": [
@@ -2562,7 +1197,7 @@
       "confidence": "high"
     },
     {
-      "id": "q131",
+      "id": "q61",
       "type": "judge",
       "stem": "子网掩码中，二进制“1”对应 IP 地址的网络号和子网号部分，“0”对应主机号部分。",
       "options": [
@@ -2582,7 +1217,7 @@
       "confidence": "high"
     },
     {
-      "id": "q132",
+      "id": "q62",
       "type": "judge",
       "stem": "ARP 应答以广播方式发送，以便所有主机都能更新缓存。",
       "options": [
@@ -2602,7 +1237,7 @@
       "confidence": "high"
     },
     {
-      "id": "q133",
+      "id": "q63",
       "type": "judge",
       "stem": "ARP 请求是以广播方式发送的，而 ARP 应答是以单播方式发送的。",
       "options": [
@@ -2622,7 +1257,7 @@
       "confidence": "high"
     },
     {
-      "id": "q134",
+      "id": "q64",
       "type": "judge",
       "stem": "A 类 IP 地址的默认子网掩码是 255.255.0.0。",
       "options": [
@@ -2642,7 +1277,7 @@
       "confidence": "high"
     },
     {
-      "id": "q135",
+      "id": "q65",
       "type": "judge",
       "stem": "IPv6 地址长 128 位，可用双冒号“::”压缩连续的 0。",
       "options": [
@@ -2662,7 +1297,7 @@
       "confidence": "high"
     },
     {
-      "id": "q136",
+      "id": "q66",
       "type": "judge",
       "stem": "UDP 是面向连接的、提供可靠交付的运输层协议。",
       "options": [
@@ -2682,7 +1317,7 @@
       "confidence": "high"
     },
     {
-      "id": "q137",
+      "id": "q67",
       "type": "judge",
       "stem": "运输层的端口号用来标识主机中的应用进程，与网络中的主机无关。",
       "options": [
@@ -2702,7 +1337,7 @@
       "confidence": "high"
     },
     {
-      "id": "q138",
+      "id": "q68",
       "type": "judge",
       "stem": "TCP 采用三次握手建立连接，可防止已失效的连接请求报文段突然传到服务器而产生错误。",
       "options": [
@@ -2722,7 +1357,7 @@
       "confidence": "high"
     },
     {
-      "id": "q139",
+      "id": "q69",
       "type": "judge",
       "stem": "TCP 的流量控制是端到端的，通过接收窗口限制发送方的发送速率。",
       "options": [
@@ -2742,7 +1377,7 @@
       "confidence": "high"
     },
     {
-      "id": "q140",
+      "id": "q70",
       "type": "judge",
       "stem": "运输层使用端口号来区分同一主机上的不同应用进程。",
       "options": [
@@ -2762,7 +1397,7 @@
       "confidence": "high"
     },
     {
-      "id": "q141",
+      "id": "q71",
       "type": "judge",
       "stem": "UDP 的首部只有 8 个字节，并且提供尽力而为的交付服务。",
       "options": [
@@ -2782,7 +1417,7 @@
       "confidence": "high"
     },
     {
-      "id": "q142",
+      "id": "q72",
       "type": "judge",
       "stem": "TCP 提供面向字节流的可靠传输服务，但不保留应用层报文的边界。",
       "options": [
@@ -2802,7 +1437,7 @@
       "confidence": "high"
     },
     {
-      "id": "q143",
+      "id": "q73",
       "type": "judge",
       "stem": "TCP 是全双工的，通信双方可以同时发送和接收数据。",
       "options": [
@@ -2822,7 +1457,7 @@
       "confidence": "high"
     },
     {
-      "id": "q144",
+      "id": "q74",
       "type": "judge",
       "stem": "在 TCP 拥塞控制中，当发生超时时，慢开始门限 ssthresh 被置为当前拥塞窗口的一半，cwnd 被置为 1。",
       "options": [
@@ -2842,7 +1477,7 @@
       "confidence": "high"
     },
     {
-      "id": "q145",
+      "id": "q75",
       "type": "judge",
       "stem": "TCP 释放连接需要四次挥手，主动关闭方最后要等待 2MSL 时间。",
       "options": [
@@ -2862,7 +1497,7 @@
       "confidence": "high"
     },
     {
-      "id": "q146",
+      "id": "q76",
       "type": "judge",
       "stem": "HTTP 是万维网客户程序与服务器程序之间传送报文的应用层协议。",
       "options": [
@@ -2882,7 +1517,7 @@
       "confidence": "high"
     },
     {
-      "id": "q147",
+      "id": "q77",
       "type": "judge",
       "stem": "电子邮件系统中，SMTP 协议用于发送邮件，POP3 协议用于从邮件服务器读取邮件。",
       "options": [
@@ -2902,7 +1537,7 @@
       "confidence": "high"
     },
     {
-      "id": "q148",
+      "id": "q78",
       "type": "judge",
       "stem": "HTTP 协议是无状态的，服务器不保留客户的历史请求信息。",
       "options": [
@@ -2922,7 +1557,7 @@
       "confidence": "high"
     },
     {
-      "id": "q149",
+      "id": "q79",
       "type": "judge",
       "stem": "DNS 采用客户—服务器方式，其域名服务器具有分层次的树形结构。",
       "options": [
@@ -2942,7 +1577,7 @@
       "confidence": "high"
     },
     {
-      "id": "q150",
+      "id": "q80",
       "type": "judge",
       "stem": "FTP 使用控制连接和数据连接两个连接，控制连接在整个会话期间保持。",
       "options": [
@@ -2960,12 +1595,89 @@
       "knowledge": "",
       "scored": true,
       "confidence": "high"
+    },
+    {
+      "id": "q81",
+      "type": "short",
+      "stem": "三种交换的特点与区别",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q82",
+      "type": "short",
+      "stem": "光纤光缆作为媒体传输介质有什么优点和特点",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q83",
+      "type": "short",
+      "stem": "MAC地址和IP地址的区别",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q84",
+      "type": "short",
+      "stem": "TCP和UDP的特点和区别",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q85",
+      "type": "short",
+      "stem": "DNS",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q86",
+      "type": "short",
+      "stem": "IP地址划分 P204 4-19",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
+    },
+    {
+      "id": "q87",
+      "type": "short",
+      "stem": "发送时延与传播时延的冲突检测机制，2t与发送时延的比较，P39 1-17",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "knowledge": "",
+      "scored": false,
+      "confidence": "high"
     }
   ],
-  "questionCount": 150,
-  "singleCount": 50,
+  "questionCount": 87,
+  "singleCount": 15,
   "multipleCount": 0,
   "judgeCount": 50,
-  "fillCount": 50,
-  "shortCount": 0
+  "fillCount": 15,
+  "shortCount": 7
 }
