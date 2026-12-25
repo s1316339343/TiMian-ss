@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T06:07:46.713Z",
+  "updatedAt": "2026-12-25T06:23:33.480Z",
   "banks": [
+    {
+      "id": "bank-my2laaarh7174e7uh0wb",
+      "title": "Python期末考试客观题",
+      "description": "",
+      "category": "2026沧交物联网（专升本）考试题",
+      "emoji": "📘",
+      "color": "blue",
+      "source": "Python（答案）.pdf",
+      "file": "bank-my2laaarh7174e7uh0wb.json",
+      "questionCount": 150,
+      "singleCount": 50,
+      "multipleCount": 50,
+      "judgeCount": 50,
+      "fillCount": 0,
+      "shortCount": 0,
+      "judgeMode": "immediate",
+      "createdAt": "2026-12-25T06:11:34.548Z",
+      "updatedAt": "2026-12-25T06:19:36.979Z"
+    },
     {
       "id": "bank-mxver6sh7g7v0a2evpuu",
       "title": "计算机网络期末考试客观题",

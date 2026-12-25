@@ -1,0 +1,3821 @@
+{
+  "id": "bank-my2laaarh7174e7uh0wb",
+  "title": "Python期末考试客观题",
+  "description": "",
+  "category": "2026沧交物联网（专升本）考试题",
+  "emoji": "📘",
+  "color": "blue",
+  "source": "Python（答案）.pdf",
+  "file": "bank-my2laaarh7174e7uh0wb.json",
+  "createdAt": "2026-12-25T06:11:34.548Z",
+  "updatedAt": "2026-12-25T06:19:36.979Z",
+  "judgeMode": "immediate",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "stem": "已知 import numpy as np，则 np.array([1, 2, 3, 4]).size 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "stem": "已知 d = {\"a\": 1}，执行 del d[\"a\"] 后，len(d) 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "stem": "下列表达式中，运算结果为 True 的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 > 5"
+        },
+        {
+          "key": "B",
+          "text": "2 == \"2\""
+        },
+        {
+          "key": "C",
+          "text": "len(\"ab\") == 2"
+        },
+        {
+          "key": "D",
+          "text": "not True"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "stem": "下列关于列表和元组的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "列表不可变，元组可变"
+        },
+        {
+          "key": "B",
+          "text": "列表可变，元组不可变"
+        },
+        {
+          "key": "C",
+          "text": "两者都不可变"
+        },
+        {
+          "key": "D",
+          "text": "两者都可变"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "stem": "下列关于 Python 自定义函数的定义写法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "function fun(a):"
+        },
+        {
+          "key": "B",
+          "text": "define fun(a):"
+        },
+        {
+          "key": "C",
+          "text": "def fun(a):"
+        },
+        {
+          "key": "D",
+          "text": "fun def(a):"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "stem": "下列标识符中，不是 Python 关键字的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "if"
+        },
+        {
+          "key": "B",
+          "text": "for"
+        },
+        {
+          "key": "C",
+          "text": "while"
+        },
+        {
+          "key": "D",
+          "text": "eval"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "stem": "Python 中用于接收用户从键盘输入的函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "print()"
+        },
+        {
+          "key": "B",
+          "text": "input()"
+        },
+        {
+          "key": "C",
+          "text": "get()"
+        },
+        {
+          "key": "D",
+          "text": "scan()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "stem": "已知 lst = [3, 1, 2]，执行 lst.sort() 后，lst[0] 的值是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "stem": "matplotlib 中用于绘制柱状图的函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "plt.bar()"
+        },
+        {
+          "key": "B",
+          "text": "plt.plot()"
+        },
+        {
+          "key": "C",
+          "text": "plt.pie()"
+        },
+        {
+          "key": "D",
+          "text": "plt.hist()"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "stem": "下列语句中，用于跳出当前整个循环的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "continue"
+        },
+        {
+          "key": "B",
+          "text": "break"
+        },
+        {
+          "key": "C",
+          "text": "pass"
+        },
+        {
+          "key": "D",
+          "text": "return"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "stem": "下列关于 if 语句的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "条件后不需要冒号"
+        },
+        {
+          "key": "B",
+          "text": "else 需要与 if 对齐且后面加冒号"
+        },
+        {
+          "key": "C",
+          "text": "elif 不能连续使用"
+        },
+        {
+          "key": "D",
+          "text": "if 后面只能跟一条语句"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "stem": "下列数据类型中，属于有序且不可变的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "列表"
+        },
+        {
+          "key": "B",
+          "text": "元组"
+        },
+        {
+          "key": "C",
+          "text": "集合"
+        },
+        {
+          "key": "D",
+          "text": "字典"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "stem": "下列变量名中，符合 Python 命名规则的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "2score"
+        },
+        {
+          "key": "B",
+          "text": "class"
+        },
+        {
+          "key": "C",
+          "text": "student_name"
+        },
+        {
+          "key": "D",
+          "text": "a-b"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "stem": "pandas 中用于查看 DataFrame 前 5 行数据的方法是",
+      "options": [
+        {
+          "key": "A",
+          "text": "df.tail()"
+        },
+        {
+          "key": "B",
+          "text": "df.head()"
+        },
+        {
+          "key": "C",
+          "text": "df.info()"
+        },
+        {
+          "key": "D",
+          "text": "df.describe()"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "stem": "pandas 中按列名选取某一列的正确写法是",
+      "options": [
+        {
+          "key": "A",
+          "text": "df(\"列名\")"
+        },
+        {
+          "key": "B",
+          "text": "df[\"列名\"]"
+        },
+        {
+          "key": "C",
+          "text": "df.column(\"列名\")"
+        },
+        {
+          "key": "D",
+          "text": "df.columns(\"列名\")"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "stem": "Python 中用于打开文件的内置函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "read()"
+        },
+        {
+          "key": "B",
+          "text": "open()"
+        },
+        {
+          "key": "C",
+          "text": "file()"
+        },
+        {
+          "key": "D",
+          "text": "load()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "stem": "下列关于数据预处理的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据预处理在数据收集之前进行"
+        },
+        {
+          "key": "B",
+          "text": "处理缺失值属于数据预处理"
+        },
+        {
+          "key": "C",
+          "text": "数据预处理只包括绘图"
+        },
+        {
+          "key": "D",
+          "text": "预处理不影响建模效果"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "stem": "在 pandas 中，用于读取 CSV 文件并生成 DataFrame 的函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "pd.read_csv()"
+        },
+        {
+          "key": "B",
+          "text": "pd.to_csv()"
+        },
+        {
+          "key": "C",
+          "text": "pd.show()"
+        },
+        {
+          "key": "D",
+          "text": "pd.plot()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "stem": "已知 s = \"Python\"，则 s[-1] 的值是",
+      "options": [
+        {
+          "key": "A",
+          "text": "\"P\""
+        },
+        {
+          "key": "B",
+          "text": "\"n\""
+        },
+        {
+          "key": "C",
+          "text": "\"o\""
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "stem": "已知 t = (1, 2, 3)，则 t[1] 的值是",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "stem": "已知 s = \"Python\"，则 s[0]的值是",
+      "options": [
+        {
+          "key": "A",
+          "text": "\"P\""
+        },
+        {
+          "key": "B",
+          "text": "\"y\""
+        },
+        {
+          "key": "C",
+          "text": "\"n\""
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "stem": "已知 a = 5, b = 2，则 a / b 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "2.5"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "10"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "stem": "表达式 7 % 3 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "stem": "已知 lst = [10, 20, 30, 40]，则 lst[1:3]的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "[10, 20]"
+        },
+        {
+          "key": "B",
+          "text": "[20, 30]"
+        },
+        {
+          "key": "C",
+          "text": "[20, 30, 40]"
+        },
+        {
+          "key": "D",
+          "text": "[10, 20, 30]"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "stem": "已知 df 是 DataFrame，用于返回其行数和列数的属性是",
+      "options": [
+        {
+          "key": "A",
+          "text": "df.shape"
+        },
+        {
+          "key": "B",
+          "text": "df.size"
+        },
+        {
+          "key": "C",
+          "text": "df.columns"
+        },
+        {
+          "key": "D",
+          "text": "df.index"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "stem": "下列关于 return 语句的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "每个函数必须写 return"
+        },
+        {
+          "key": "B",
+          "text": "return 可以返回多个值"
+        },
+        {
+          "key": "C",
+          "text": "return 后函数继续执行"
+        },
+        {
+          "key": "D",
+          "text": "return 只能返回数字"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "stem": "已知 import numpy as np，则 np.zeros(3) 生成的数组是",
+      "options": [
+        {
+          "key": "A",
+          "text": "[1, 1, 1]"
+        },
+        {
+          "key": "B",
+          "text": "[0, 0, 0]"
+        },
+        {
+          "key": "C",
+          "text": "[0, 1, 2]"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "stem": "下列内置函数中，用于计算序列元素总和的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "max()"
+        },
+        {
+          "key": "B",
+          "text": "sum()"
+        },
+        {
+          "key": "C",
+          "text": "min()"
+        },
+        {
+          "key": "D",
+          "text": "abs()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "stem": "已知 d = {\"a\": 1, \"b\": 2}，则 d.get(\"c\", 0) 的返回结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "None"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "stem": "已知 def f(a, b=2): return a + b，则 f(3) 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q31",
+      "type": "single",
+      "stem": "已知 a = np.array([[1, 2], [3, 4]])，则 a.shape 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "(2, 2)"
+        },
+        {
+          "key": "C",
+          "text": "(4,)"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q32",
+      "type": "single",
+      "stem": "Python 中用于查看变量数据类型的内置函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "print()"
+        },
+        {
+          "key": "B",
+          "text": "type()"
+        },
+        {
+          "key": "C",
+          "text": "input()"
+        },
+        {
+          "key": "D",
+          "text": "len()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q33",
+      "type": "single",
+      "stem": "下列关于函数参数的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "函数必须有参数"
+        },
+        {
+          "key": "B",
+          "text": "函数可以没有参数"
+        },
+        {
+          "key": "C",
+          "text": "函数只能有一个参数"
+        },
+        {
+          "key": "D",
+          "text": "参数必须指定数据类型"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q34",
+      "type": "single",
+      "stem": "在 pandas 中，用于将 DataFrame 保存为 CSV 文件的方法是",
+      "options": [
+        {
+          "key": "A",
+          "text": "df.read_csv()"
+        },
+        {
+          "key": "B",
+          "text": "df.to_csv()"
+        },
+        {
+          "key": "C",
+          "text": "df.save_csv()"
+        },
+        {
+          "key": "D",
+          "text": "df.write_csv()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "stem": "已知 s = \"a,b,c\"，执行 s.split(\",\") 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "\"abc\""
+        },
+        {
+          "key": "B",
+          "text": "[\"a\", \"b\", \"c\"]"
+        },
+        {
+          "key": "C",
+          "text": "(\"a\", \"b\", \"c\")"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q36",
+      "type": "single",
+      "stem": "已知 import numpy as np，则 np.array([1, 2, 3]) * 2 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "[1, 2, 3, 1, 2, 3]"
+        },
+        {
+          "key": "B",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "key": "C",
+          "text": "[1, 2, 6]"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "stem": "表达式 3 ** 2 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "9"
+        },
+        {
+          "key": "C",
+          "text": "8"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "stem": "已知 x = 3，执行 x += 2 后，x 的值是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "stem": "已知 x = [1, 2, 3]，则 len(x) 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q40",
+      "type": "single",
+      "stem": "下列方法中，属于字符串常用方法的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "append()"
+        },
+        {
+          "key": "B",
+          "text": "split()"
+        },
+        {
+          "key": "C",
+          "text": "sort()"
+        },
+        {
+          "key": "D",
+          "text": "pop()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "stem": "在 for i in range(5): 循环中，循环体执行的次数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "stem": "matplotlib 中用于绘制折线图的函数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "plt.bar()"
+        },
+        {
+          "key": "B",
+          "text": "plt.plot()"
+        },
+        {
+          "key": "C",
+          "text": "plt.hist()"
+        },
+        {
+          "key": "D",
+          "text": "plt.scatter()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "stem": "下列关于 Python 单行注释的说法，正确的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "单行注释用 //"
+        },
+        {
+          "key": "B",
+          "text": "单行注释用 #"
+        },
+        {
+          "key": "C",
+          "text": "注释会被程序执行"
+        },
+        {
+          "key": "D",
+          "text": "单行注释用 /* */"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "stem": "已知 import numpy as np，则 np.arange(1, 5) 的结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "[1, 2, 3, 4]"
+        },
+        {
+          "key": "B",
+          "text": "[1, 2, 3, 4, 5]"
+        },
+        {
+          "key": "C",
+          "text": "[0, 1, 2, 3]"
+        },
+        {
+          "key": "D",
+          "text": "[1, 5]"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "stem": "已知 d = {\"语文\": 90, \"数学\": 85}，执行 d[\"英语\"] = 95 后，字典中键值对的个数是",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q46",
+      "type": "single",
+      "stem": "下列数据类型中，属于无序且不重复元素集合的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "列表"
+        },
+        {
+          "key": "B",
+          "text": "元组"
+        },
+        {
+          "key": "C",
+          "text": "集合"
+        },
+        {
+          "key": "D",
+          "text": "字典"
+        }
+      ],
+      "answer": "C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "stem": "已知 s = \"hello\"，则 s.upper() 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "\"hello\""
+        },
+        {
+          "key": "B",
+          "text": "\"HELLO\""
+        },
+        {
+          "key": "C",
+          "text": "\"Hello\""
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q48",
+      "type": "single",
+      "stem": "表达式 7 // 2 的运行结果是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3.5"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q49",
+      "type": "single",
+      "stem": "下列表达式中，结果为字符串类型的是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 + 4"
+        },
+        {
+          "key": "B",
+          "text": "\"3\" + \"4\""
+        },
+        {
+          "key": "C",
+          "text": "3 * 4"
+        },
+        {
+          "key": "D",
+          "text": "3 / 4"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "stem": "已知 lst = [1, 2, 3]，执行 lst.append(4) 后，lst 的长度是",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "程序报错"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q51",
+      "type": "multiple",
+      "stem": "下列关于自定义函数的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "使用 def 关键字定义函数"
+        },
+        {
+          "key": "B",
+          "text": "函数内部变量一定是全局变量"
+        },
+        {
+          "key": "C",
+          "text": "函数可以没有参数"
+        },
+        {
+          "key": "D",
+          "text": "函数调用必须写在函数定义之前"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q52",
+      "type": "multiple",
+      "stem": "下列关于 return 语句的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以返回多个值"
+        },
+        {
+          "key": "B",
+          "text": "return 后函数继续执行"
+        },
+        {
+          "key": "C",
+          "text": "每个函数必须写 return"
+        },
+        {
+          "key": "D",
+          "text": "省略时默认返回 None"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q53",
+      "type": "multiple",
+      "stem": "下列关于缺失值处理的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以删除含缺失值的行"
+        },
+        {
+          "key": "B",
+          "text": "可以用均值填充"
+        },
+        {
+          "key": "C",
+          "text": "缺失值不影响任何分析"
+        },
+        {
+          "key": "D",
+          "text": "isnull()用于填充缺失值"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q54",
+      "type": "multiple",
+      "stem": "下列 pandas 操作中，属于数据清洗的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "df.dropna()"
+        },
+        {
+          "key": "B",
+          "text": "df.drop_duplicates()"
+        },
+        {
+          "key": "C",
+          "text": "df.head()"
+        },
+        {
+          "key": "D",
+          "text": "df.plot()"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q55",
+      "type": "multiple",
+      "stem": "下列 Python 关键字中，用于流程控制的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "if"
+        },
+        {
+          "key": "B",
+          "text": "while"
+        },
+        {
+          "key": "C",
+          "text": "class"
+        },
+        {
+          "key": "D",
+          "text": "import"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q56",
+      "type": "multiple",
+      "stem": "下列关于 pandas DataFrame 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以用 df.head()查看前几行数据"
+        },
+        {
+          "key": "B",
+          "text": "DataFrame 只能存储数值型数据"
+        },
+        {
+          "key": "C",
+          "text": "可以用 df[\"列名\"]提取某一列"
+        },
+        {
+          "key": "D",
+          "text": "DataFrame 没有行索引"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q57",
+      "type": "multiple",
+      "stem": "下列关于列表的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以通过下标访问元素"
+        },
+        {
+          "key": "B",
+          "text": "可以使用 append()添加元素"
+        },
+        {
+          "key": "C",
+          "text": "元素类型必须全部相同"
+        },
+        {
+          "key": "D",
+          "text": "元素创建后不可修改"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q58",
+      "type": "multiple",
+      "stem": "下列关于 for 循环的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能遍历字符串"
+        },
+        {
+          "key": "B",
+          "text": "循环次数必须为 1"
+        },
+        {
+          "key": "C",
+          "text": "可以遍历列表"
+        },
+        {
+          "key": "D",
+          "text": "常与 range()配合使用"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q59",
+      "type": "multiple",
+      "stem": "NumPy 数组常用的属性有",
+      "options": [
+        {
+          "key": "A",
+          "text": "shape"
+        },
+        {
+          "key": "B",
+          "text": "add()"
+        },
+        {
+          "key": "C",
+          "text": "size"
+        },
+        {
+          "key": "D",
+          "text": "sort()"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q60",
+      "type": "multiple",
+      "stem": "下列 Python 内置函数中，返回值为布尔类型的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "len()"
+        },
+        {
+          "key": "B",
+          "text": "sum()"
+        },
+        {
+          "key": "C",
+          "text": "isinstance()"
+        },
+        {
+          "key": "D",
+          "text": "all()"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q61",
+      "type": "multiple",
+      "stem": "下列关于 break 和 continue 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "break 结束整个循环"
+        },
+        {
+          "key": "B",
+          "text": "continue 结束整个循环"
+        },
+        {
+          "key": "C",
+          "text": "continue 跳过本次循环剩余语句"
+        },
+        {
+          "key": "D",
+          "text": "break 只能用于 if 语句"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q62",
+      "type": "multiple",
+      "stem": "下列 pandas 方法中，用于查看数据基本信息的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "append()"
+        },
+        {
+          "key": "B",
+          "text": "head()"
+        },
+        {
+          "key": "C",
+          "text": "describe()"
+        },
+        {
+          "key": "D",
+          "text": "insert()"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q63",
+      "type": "multiple",
+      "stem": "下列关于字符串的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以使用 append()追加字符"
+        },
+        {
+          "key": "B",
+          "text": "字符串元素可以通过下标直接修改"
+        },
+        {
+          "key": "C",
+          "text": "可以使用 len()求字符串长度"
+        },
+        {
+          "key": "D",
+          "text": "可以使用+连接两个字符串"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q64",
+      "type": "multiple",
+      "stem": "在数据分析流程中，属于常见数据预处理操作的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "绘制柱状图"
+        },
+        {
+          "key": "B",
+          "text": "处理缺失值"
+        },
+        {
+          "key": "C",
+          "text": "训练分类模型"
+        },
+        {
+          "key": "D",
+          "text": "删除重复数据"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q65",
+      "type": "multiple",
+      "stem": "下列 Python 表达式中，运算结果的数据类型为整数的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 / 2"
+        },
+        {
+          "key": "B",
+          "text": "2 ** 3"
+        },
+        {
+          "key": "C",
+          "text": "\"2\" + \"3\""
+        },
+        {
+          "key": "D",
+          "text": "5 // 2"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q66",
+      "type": "multiple",
+      "stem": "下列关于字典的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "键必须唯一"
+        },
+        {
+          "key": "B",
+          "text": "键可以是列表"
+        },
+        {
+          "key": "C",
+          "text": "可以使用 append()添加键值对"
+        },
+        {
+          "key": "D",
+          "text": "可以通过键访问对应的值"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q67",
+      "type": "multiple",
+      "stem": "下列方法中，属于字符串常用方法的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "append()"
+        },
+        {
+          "key": "B",
+          "text": "split()"
+        },
+        {
+          "key": "C",
+          "text": "sort()"
+        },
+        {
+          "key": "D",
+          "text": "upper()"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q68",
+      "type": "multiple",
+      "stem": "下列关于数据可视化的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "折线图适合比较类别数值"
+        },
+        {
+          "key": "B",
+          "text": "柱状图适合比较类别数值"
+        },
+        {
+          "key": "C",
+          "text": "直方图适合查看数据分布"
+        },
+        {
+          "key": "D",
+          "text": "图表无需任何标注"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q69",
+      "type": "multiple",
+      "stem": "关于 pandas DataFrame 的基本特征，下列说法正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "是二维表格结构"
+        },
+        {
+          "key": "B",
+          "text": "只能存储数值型数据"
+        },
+        {
+          "key": "C",
+          "text": "没有行索引"
+        },
+        {
+          "key": "D",
+          "text": "不同列的数据类型可以不同"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q70",
+      "type": "multiple",
+      "stem": "下列 Python 内置数据类型中，属于不可变类型的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "整数"
+        },
+        {
+          "key": "B",
+          "text": "列表"
+        },
+        {
+          "key": "C",
+          "text": "字符串"
+        },
+        {
+          "key": "D",
+          "text": "字典"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q71",
+      "type": "multiple",
+      "stem": "下列方法中，属于列表常用方法的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "append()"
+        },
+        {
+          "key": "B",
+          "text": "sort()"
+        },
+        {
+          "key": "C",
+          "text": "get()"
+        },
+        {
+          "key": "D",
+          "text": "split()"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q72",
+      "type": "multiple",
+      "stem": "下列关于分组聚合的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可用 groupby()进行分组"
+        },
+        {
+          "key": "B",
+          "text": "groupby()只能按一列分组"
+        },
+        {
+          "key": "C",
+          "text": "分组后不能做统计"
+        },
+        {
+          "key": "D",
+          "text": "常配合 sum()、mean()等统计"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q73",
+      "type": "multiple",
+      "stem": "下列关于机器学习中训练集与测试集的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "测试集用于训练模型"
+        },
+        {
+          "key": "B",
+          "text": "两者必须完全相同"
+        },
+        {
+          "key": "C",
+          "text": "训练集用于训练模型"
+        },
+        {
+          "key": "D",
+          "text": "train_test_split 可划分数据集"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q74",
+      "type": "multiple",
+      "stem": "下列关于 lambda 函数的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "用于创建匿名函数"
+        },
+        {
+          "key": "B",
+          "text": "必须使用 def 关键字"
+        },
+        {
+          "key": "C",
+          "text": "可以作为参数传递"
+        },
+        {
+          "key": "D",
+          "text": "函数体必须包含 return 语句"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q75",
+      "type": "multiple",
+      "stem": "在 matplotlib 中，下列可用于绘制统计图的函数有",
+      "options": [
+        {
+          "key": "A",
+          "text": "plt.hist()"
+        },
+        {
+          "key": "B",
+          "text": "plt.read()"
+        },
+        {
+          "key": "C",
+          "text": "plt.shape()"
+        },
+        {
+          "key": "D",
+          "text": "plt.scatter()"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q76",
+      "type": "multiple",
+      "stem": "下列关于字符串切片的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "s[0]取第一个字符"
+        },
+        {
+          "key": "B",
+          "text": "s[1:3]包含下标 3 的字符"
+        },
+        {
+          "key": "C",
+          "text": "s[-1]取最后一个字符"
+        },
+        {
+          "key": "D",
+          "text": "切片会修改原字符串"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q77",
+      "type": "multiple",
+      "stem": "在 matplotlib 中，下列用于图表标注与修饰的函数有",
+      "options": [
+        {
+          "key": "A",
+          "text": "plt.plot()"
+        },
+        {
+          "key": "B",
+          "text": "plt.xlabel()"
+        },
+        {
+          "key": "C",
+          "text": "plt.bar()"
+        },
+        {
+          "key": "D",
+          "text": "plt.title()"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q78",
+      "type": "multiple",
+      "stem": "下列关于 Python 运算符的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "== 表示赋值"
+        },
+        {
+          "key": "B",
+          "text": "** 表示幂运算"
+        },
+        {
+          "key": "C",
+          "text": "/ 表示整除"
+        },
+        {
+          "key": "D",
+          "text": "% 表示取余"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q79",
+      "type": "multiple",
+      "stem": "下列关于 Python 注释的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "单行注释以#开头"
+        },
+        {
+          "key": "B",
+          "text": "注释不参与程序执行"
+        },
+        {
+          "key": "C",
+          "text": "注释会被解释器执行"
+        },
+        {
+          "key": "D",
+          "text": "单行注释用//"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q80",
+      "type": "multiple",
+      "stem": "下列关于 NumPy 数组运算的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "数组与标量不能运算"
+        },
+        {
+          "key": "B",
+          "text": "两个等长数组不能相加"
+        },
+        {
+          "key": "C",
+          "text": "支持向量化运算"
+        },
+        {
+          "key": "D",
+          "text": "np.mean()可求平均值"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q81",
+      "type": "multiple",
+      "stem": "下列关于 pandas 读取 CSV 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "使用 df.to_csv()读取"
+        },
+        {
+          "key": "B",
+          "text": "使用 pd.read_csv()读取"
+        },
+        {
+          "key": "C",
+          "text": "读取结果一定是 Series"
+        },
+        {
+          "key": "D",
+          "text": "可指定 encoding 参数"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q82",
+      "type": "multiple",
+      "stem": "下列关于数据分析一般流程的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "先训练模型再收集数据"
+        },
+        {
+          "key": "B",
+          "text": "数据清洗是重要环节"
+        },
+        {
+          "key": "C",
+          "text": "结果可视化有助于展示"
+        },
+        {
+          "key": "D",
+          "text": "预处理可以完全省略"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q83",
+      "type": "multiple",
+      "stem": "下列关于 sklearn 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "是常用的机器学习库"
+        },
+        {
+          "key": "B",
+          "text": "仅能用于数据绘图"
+        },
+        {
+          "key": "C",
+          "text": "RandomForestClassifier 可用于分类"
+        },
+        {
+          "key": "D",
+          "text": "只能处理文本数据"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q84",
+      "type": "multiple",
+      "stem": "下列关于 while 循环的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "条件为真时继续执行"
+        },
+        {
+          "key": "B",
+          "text": "循环次数必须事先确定"
+        },
+        {
+          "key": "C",
+          "text": "可能出现死循环"
+        },
+        {
+          "key": "D",
+          "text": "不能使用 break"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q85",
+      "type": "multiple",
+      "stem": "下列表达式中，运算结果为整数的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "7 / 2"
+        },
+        {
+          "key": "B",
+          "text": "\"2\" + \"3\""
+        },
+        {
+          "key": "C",
+          "text": "2 ** 3"
+        },
+        {
+          "key": "D",
+          "text": "7 // 2"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q86",
+      "type": "multiple",
+      "stem": "下列关于集合的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "元素可以重复"
+        },
+        {
+          "key": "B",
+          "text": "元素不重复"
+        },
+        {
+          "key": "C",
+          "text": "可以用 add()添加元素"
+        },
+        {
+          "key": "D",
+          "text": "可以通过下标访问元素"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q87",
+      "type": "multiple",
+      "stem": "下列关于 pandas 统计方法的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "sum()求和"
+        },
+        {
+          "key": "B",
+          "text": "head()查看前几行"
+        },
+        {
+          "key": "C",
+          "text": "mean()求均值"
+        },
+        {
+          "key": "D",
+          "text": "dropna()删除缺失值"
+        }
+      ],
+      "answer": "A,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q88",
+      "type": "multiple",
+      "stem": "下列关于文件操作的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "open()用于打开文件"
+        },
+        {
+          "key": "B",
+          "text": "\"r\"表示写入模式"
+        },
+        {
+          "key": "C",
+          "text": "read()用于关闭文件"
+        },
+        {
+          "key": "D",
+          "text": "with 语句可自动关闭文件"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q89",
+      "type": "multiple",
+      "stem": "下列关于字典方法的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "append()添加键值对"
+        },
+        {
+          "key": "B",
+          "text": "keys()返回所有键"
+        },
+        {
+          "key": "C",
+          "text": "sort()对键排序"
+        },
+        {
+          "key": "D",
+          "text": "values()返回所有值"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q90",
+      "type": "multiple",
+      "stem": "下列关于 pandas Series 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能存储字符串"
+        },
+        {
+          "key": "B",
+          "text": "是一维带标签数组"
+        },
+        {
+          "key": "C",
+          "text": "没有索引"
+        },
+        {
+          "key": "D",
+          "text": "可通过下标访问元素"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q91",
+      "type": "multiple",
+      "stem": "在 Python 流程控制中，用于构成循环结构的关键字有",
+      "options": [
+        {
+          "key": "A",
+          "text": "def"
+        },
+        {
+          "key": "B",
+          "text": "for"
+        },
+        {
+          "key": "C",
+          "text": "import"
+        },
+        {
+          "key": "D",
+          "text": "while"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q92",
+      "type": "multiple",
+      "stem": "下列关于函数定义的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "函数必须有 return 语句"
+        },
+        {
+          "key": "B",
+          "text": "使用 def 关键字"
+        },
+        {
+          "key": "C",
+          "text": "函数必须有参数"
+        },
+        {
+          "key": "D",
+          "text": "可以有默认参数"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q93",
+      "type": "multiple",
+      "stem": "已知 import numpy as np，下列函数中可用于生成数组的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "np.show()"
+        },
+        {
+          "key": "B",
+          "text": "np.savefig()"
+        },
+        {
+          "key": "C",
+          "text": "np.arange()"
+        },
+        {
+          "key": "D",
+          "text": "np.zeros()"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q94",
+      "type": "multiple",
+      "stem": "下列关于字符串方法的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "strip()可去除首尾空白"
+        },
+        {
+          "key": "B",
+          "text": "replace()可替换子串"
+        },
+        {
+          "key": "C",
+          "text": "append()可追加字符"
+        },
+        {
+          "key": "D",
+          "text": "sort()可对字符排序"
+        }
+      ],
+      "answer": "A,B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q95",
+      "type": "multiple",
+      "stem": "下列数据中，属于 Python 可变数据类型的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "列表"
+        },
+        {
+          "key": "B",
+          "text": "元组"
+        },
+        {
+          "key": "C",
+          "text": "字符串"
+        },
+        {
+          "key": "D",
+          "text": "字典"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q96",
+      "type": "multiple",
+      "stem": "下列关于 df.loc 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "只能选取一列"
+        },
+        {
+          "key": "B",
+          "text": "按位置索引选取"
+        },
+        {
+          "key": "C",
+          "text": "按标签选取数据"
+        },
+        {
+          "key": "D",
+          "text": "可选取指定的行和列"
+        }
+      ],
+      "answer": "C,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q97",
+      "type": "multiple",
+      "stem": "下列关于变量命名规则的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以以数字开头"
+        },
+        {
+          "key": "B",
+          "text": "不能使用 Python 关键字"
+        },
+        {
+          "key": "C",
+          "text": "区分大小写"
+        },
+        {
+          "key": "D",
+          "text": "名称中可以包含空格"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q98",
+      "type": "multiple",
+      "stem": "下列关于 pandas 的说法，正确的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "read_csv()用于保存文件"
+        },
+        {
+          "key": "B",
+          "text": "to_csv()用于保存文件"
+        },
+        {
+          "key": "C",
+          "text": "df.shape 返回(行数,列数)"
+        },
+        {
+          "key": "D",
+          "text": "df.head()查看最后几行"
+        }
+      ],
+      "answer": "B,C",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q99",
+      "type": "multiple",
+      "stem": "在 matplotlib 中，下列常用于绘制图表的函数有",
+      "options": [
+        {
+          "key": "A",
+          "text": "plt.read()"
+        },
+        {
+          "key": "B",
+          "text": "plt.bar()"
+        },
+        {
+          "key": "C",
+          "text": "plt.shape()"
+        },
+        {
+          "key": "D",
+          "text": "plt.plot()"
+        }
+      ],
+      "answer": "B,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q100",
+      "type": "multiple",
+      "stem": "已知 import numpy as np，下列函数中可用于创建数组的有",
+      "options": [
+        {
+          "key": "A",
+          "text": "np.zeros()"
+        },
+        {
+          "key": "B",
+          "text": "np.show()"
+        },
+        {
+          "key": "C",
+          "text": "np.savefig()"
+        },
+        {
+          "key": "D",
+          "text": "np.ones()"
+        }
+      ],
+      "answer": "A,D",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q101",
+      "type": "judge",
+      "stem": "pandas 中，df.head()默认查看最后 5 行数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q102",
+      "type": "judge",
+      "stem": "Python 是区分大小写的语言。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q103",
+      "type": "judge",
+      "stem": "matplotlib 中，plt.bar()常用于绘制柱状图。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q104",
+      "type": "judge",
+      "stem": "Python 中，for 循环可以遍历列表、字符串等可迭代对象。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q105",
+      "type": "judge",
+      "stem": "在 Python 中，以#开头的单行注释不会被程序执行。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q106",
+      "type": "judge",
+      "stem": "NumPy 中，np.array([1, 2, 3])创建的是一个一维数组。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q107",
+      "type": "judge",
+      "stem": "continue 语句用于结束整个循环。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q108",
+      "type": "judge",
+      "stem": "pandas 中，fillna()方法可用于填充缺失值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q109",
+      "type": "judge",
+      "stem": "字典的键必须是不可变对象，因此可以使用列表作为字典的键。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q110",
+      "type": "judge",
+      "stem": "函数内部定义的变量默认是局部变量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q111",
+      "type": "judge",
+      "stem": "字典中的键可以重复出现。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q112",
+      "type": "judge",
+      "stem": "break 语句用于结束当前所在的整个循环。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q113",
+      "type": "judge",
+      "stem": "函数定义时必须书写 return 语句，否则程序会报错。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q114",
+      "type": "judge",
+      "stem": "NumPy 数组支持向量化运算，通常无需逐元素编写循环。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q115",
+      "type": "judge",
+      "stem": "定义函数时可以不设置任何参数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q116",
+      "type": "judge",
+      "stem": "表达式 3 / 2 的运行结果是 1。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q117",
+      "type": "judge",
+      "stem": "lambda 关键字用于定义匿名函数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q118",
+      "type": "judge",
+      "stem": "np.ones((2, 3))创建一个 2 行 3 列、元素全为 1 的数组。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q119",
+      "type": "judge",
+      "stem": "matplotlib 中，plt.hist()常用于绘制直方图。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q120",
+      "type": "judge",
+      "stem": "函数中没有 return 语句时，默认返回 None。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q121",
+      "type": "judge",
+      "stem": "在 Python 中，整数和浮点数都属于数值类型，可以直接进行加法运算。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q122",
+      "type": "judge",
+      "stem": "NumPy 数组的 shape 属性返回由各维度大小组成的元组。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q123",
+      "type": "judge",
+      "stem": "在 Python 中，运算符==用于判断两个值是否相等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q124",
+      "type": "judge",
+      "stem": "Python 中，变量名可以以数字开头。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q125",
+      "type": "judge",
+      "stem": "表达式 2 ** 3 与 3 ** 2 的运行结果相同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q126",
+      "type": "judge",
+      "stem": "集合中可以存放多个相同的元素，例如 set([1, 1, 2])的结果为{1, 1, 2}。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q127",
+      "type": "judge",
+      "stem": "列表和元组都支持切片操作。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q128",
+      "type": "judge",
+      "stem": "集合是一种有序的数据结构。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q129",
+      "type": "judge",
+      "stem": "元组创建后不能增加或删除元素。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q130",
+      "type": "judge",
+      "stem": "if 语句的条件表达式后必须写冒号。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q131",
+      "type": "judge",
+      "stem": "字符串可以通过下标直接修改指定位置的字符。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q132",
+      "type": "judge",
+      "stem": "列表的 append()方法会在原列表上直接修改。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q133",
+      "type": "judge",
+      "stem": "列表中的元素可以通过下标修改，而元组中的元素不能用下标直接修改。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q134",
+      "type": "judge",
+      "stem": "range(5)会产生 0、1、2、3、4 这五个整数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q135",
+      "type": "judge",
+      "stem": "字典的 get()方法在键不存在时不会报错。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q136",
+      "type": "judge",
+      "stem": "在 Python 中，open()函数用于打开文件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q137",
+      "type": "judge",
+      "stem": "在 matplotlib 中，plt.plot()用于绘制直方图。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q138",
+      "type": "judge",
+      "stem": "可以使用 in 关键字判断某个键是否存在于字典中。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q139",
+      "type": "judge",
+      "stem": "pandas 中，df.to_csv()用于读取 CSV 文件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q140",
+      "type": "judge",
+      "stem": "else 子句可以单独使用，不需要配合 if 语句。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q141",
+      "type": "judge",
+      "stem": "字符串方法 split()在不指定分隔符时默认按空白字符拆分。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q142",
+      "type": "judge",
+      "stem": "pandas 中，df.shape 返回一个元组，表示数据表的行数和列数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q143",
+      "type": "judge",
+      "stem": "表达式 len(\"Python\") 的结果是 6。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q144",
+      "type": "judge",
+      "stem": "数据预处理中的删除重复数据属于常见操作。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q145",
+      "type": "judge",
+      "stem": "pandas 中，dropna()方法用于填充缺失值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q146",
+      "type": "judge",
+      "stem": "缺失值可以不经任何处理直接用于所有机器学习模型训练。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q147",
+      "type": "judge",
+      "stem": "sklearn 中，fit()用于训练模型，predict()用于进行预测。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q148",
+      "type": "judge",
+      "stem": "pandas 中，df[\"列名\"]可以提取指定列，其结果为 Series。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q149",
+      "type": "judge",
+      "stem": "空列表 [] 的布尔值为 False。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    },
+    {
+      "id": "q150",
+      "type": "judge",
+      "stem": "pandas 中，DataFrame 只能存储数值型数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "analysis": "",
+      "knowledge": "",
+      "scored": true,
+      "confidence": "high"
+    }
+  ],
+  "questionCount": 150,
+  "singleCount": 50,
+  "multipleCount": 50,
+  "judgeCount": 50,
+  "fillCount": 0,
+  "shortCount": 0
+}
