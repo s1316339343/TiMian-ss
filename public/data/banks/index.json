@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:05:53.209Z",
+  "updatedAt": "2026-12-25T06:07:46.713Z",
   "banks": [
     {
       "id": "bank-mxver6sh7g7v0a2evpuu",
@@ -39,25 +39,6 @@
       "judgeMode": "immediate",
       "createdAt": "2026-12-20T05:29:01.587Z",
       "updatedAt": "2026-12-20T08:25:45.198Z"
-    },
-    {
-      "id": "bank-mxve7ay0etqpm23w2vv0",
-      "title": "Python期末考试客观题",
-      "description": "",
-      "category": "2026沧交物联网（专升本）考试题",
-      "emoji": "📘",
-      "color": "blue",
-      "source": "z-Python.pdf",
-      "file": "bank-mxve7ay0etqpm23w2vv0.json",
-      "questionCount": 100,
-      "singleCount": 40,
-      "multipleCount": 20,
-      "judgeCount": 40,
-      "fillCount": 0,
-      "shortCount": 0,
-      "judgeMode": "immediate",
-      "createdAt": "2026-12-20T05:17:53.416Z",
-      "updatedAt": "2026-12-20T05:25:57.921Z"
     },
     {
       "id": "bank-mwzr9zdd1on1n4josgeg",
